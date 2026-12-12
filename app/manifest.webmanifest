@@ -1,0 +1,16 @@
+{
+  "name": "Travessia 2027 — Nossos passos na história da redenção",
+  "short_name": "Travessia",
+  "description": "52 semanas, 260 devocionais e 52 encontros em casa.",
+  "lang": "pt-BR",
+  "start_url": "./#/hoje",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3e7d3",
+  "theme_color": "#f3e7d3",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
