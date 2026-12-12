@@ -243,7 +243,7 @@
     <section class="hero">
       ${dunas}
       <div class="hero-dentro">
-        <img class="logo-igreja hero-logo" src="assets/logo-alianca-vv.png" alt="Aliança Vista Verde" width="600" height="215">
+        <span class="logo-igreja hero-logo" role="img" aria-label="Aliança Vista Verde e Jardins"><img src="assets/logo-alianca-base.png" alt="" width="600" height="215"><span class="logo-script" aria-hidden="true">Vista Verde e Jardins</span></span>
         <p class="sobretitulo">Lecionário 2027 • Igreja Aliança</p>
         <h1 class="logo-grande" aria-label="Travessia">
           <span>TRAVESSIA</span>

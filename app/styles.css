@@ -344,9 +344,11 @@ p { margin: 0 0 .8em; }
 .footer { text-align: center; padding: 40px 20px 30px; color: var(--suave); font-size: .82rem; border-top: 1px solid var(--linha); margin-top: 20px; }
 .footer-logo { display: flex; flex-direction: column; align-items: center; margin-bottom: 12px; }
 .footer-logo small { font-size: .6rem; letter-spacing: .26em; text-transform: uppercase; }
-.logo-igreja { display: block; height: auto; margin: 0 auto; }
-.hero-logo { width: 150px; margin-bottom: 26px; }
-.footer-igreja { width: 140px; margin: 22px auto 14px; opacity: .9; }
+.logo-igreja { position: relative; display: block; margin: 0 auto; container-type: inline-size; }
+.logo-igreja img { display: block; width: 100%; height: auto; }
+.logo-script { position: absolute; left: 38.6%; top: 53%; white-space: nowrap; font-family: "Satisfy", "Brush Script MT", cursive; font-size: 7.1cqw; line-height: 1.2; color: var(--marrom); }
+.hero-logo { width: 124px; margin-bottom: 22px; }
+.footer-igreja { width: 116px; margin: 22px auto 14px; opacity: .92; }
 .footer-verse { font-family: var(--serif); font-style: italic; font-size: 1rem; max-width: 520px; margin: 10px auto 0; }
 
 .toast { position: fixed; left: 50%; bottom: calc(var(--tabbar) + 16px + env(safe-area-inset-bottom)); transform: translate(-50%, 20px); opacity: 0; pointer-events: none; z-index: 40; padding: 12px 20px; border-radius: 99px; background: var(--marrom); color: #fff4e2; font-size: .88rem; font-weight: 600; box-shadow: 0 10px 30px -10px rgba(0, 0, 0, .5); transition: all .25s; max-width: calc(100% - 32px); text-align: center; }
@@ -379,7 +381,7 @@ p { margin: 0 0 .8em; }
   .topnav a:hover { background: rgba(90, 31, 14, .07); }
   .topnav a.ativo { background: var(--marrom); color: #fff4e2; }
   .hero { padding: 80px 20px 110px; }
-  .hero-logo { width: 180px; }
+  .hero-logo { width: 140px; }
   .secao { padding: 40px 28px; }
   .linha-do-ano-secao .secao-cab { padding: 0 max(28px, calc((100vw - var(--max)) / 2 + 28px)); }
   .linha-do-ano-secao { max-width: none; }
