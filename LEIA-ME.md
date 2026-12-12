@@ -63,10 +63,14 @@ Abra http://localhost:5173. Para simular outra data: `http://localhost:5173/?hoj
 
 Publicado na Vercel (time **drineos-projects**, projeto **travessia-2027**): https://travessia-2027.vercel.app
 
-Para publicar uma atualização (ex.: depois de colocar links em `mensagens.js`):
+O código fica em https://github.com/drineo11/travessia-2027, conectado à Vercel: **cada envio (push) para a branch `main` publica o site automaticamente** em 1–2 minutos.
+
+Para publicar uma atualização (ex.: depois de colocar links em `mensagens.js`), na pasta Travessia:
 
 ```powershell
-cd app; vercel deploy --prod --yes --scope drineos-projects
+git add -A; git commit -m "Link da mensagem da semana 4"; git push
 ```
+
+Também dá para editar `app/mensagens.js` direto no site do GitHub (ícone de lápis → *Commit changes*) — a Vercel publica do mesmo jeito.
 
 Qualquer outra hospedagem de site estático serve (GitHub Pages, Netlify, Vercel, Cloudflare Pages ou a hospedagem da igreja): basta enviar o conteúdo da pasta `app/`. Depois de publicar alterações, aumente a versão em `app/sw.js` (`travessia-v1` → `travessia-v2`) para os celulares buscarem a versão nova.
