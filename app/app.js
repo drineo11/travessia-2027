@@ -55,7 +55,7 @@
   }
 
   /* ---------- progresso (localStorage) ---------- */
-  let store = { feito: {}, notas: {} };
+  let store = { feito: {} };
   try { store = Object.assign(store, JSON.parse(localStorage.getItem(STORE_KEY) || "{}")); } catch (e) { /* ignora */ }
   const salvar = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (e) { /* ignora */ } };
   const chave = (n, item) => `${n}:${item}`;
@@ -175,10 +175,6 @@
 
   function blocoCasa(w, destaque) {
     const c = w.casa;
-    const nota = (campo, rotulo, ph) => {
-      const v = (store.notas[w.n] || {})[campo] || "";
-      return `<label class="nota"><span>${rotulo}</span><textarea rows="2" data-nota="${campo}" data-n="${w.n}" placeholder="${ph}">${esc(v)}</textarea></label>`;
-    };
     return `<section class="cartao casa${destaque ? " casa-hoje" : ""}" id="casa">
       <div class="rotulo"><span>Descobertas em Casa • Nós e a Palavra</span><time>${destaque ? "hoje • " : ""}sugestão: sábado, ${dataCurta(c.data)}</time></div>
       <h2 class="titulo-serif">${esc(c.titulo)}</h2>
@@ -190,11 +186,6 @@
         <li><h3>Colocar em prática</h3><p>${c.pratica.titulo ? `<strong>${esc(c.pratica.titulo)}.</strong> ` : ""}${esc(c.pratica.texto)}</p></li>
         <li><h3>Nossa missão</h3><p>${esc(c.missao)}</p></li>
       </ol>
-      <div class="notas">
-        ${nota("descoberta", "A descoberta que queremos guardar", "Escreva aqui…")}
-        ${nota("oracao", "Por quem vamos orar", "Nomes e pedidos…")}
-        <p class="nota-aviso">As anotações ficam salvas só neste aparelho.</p>
-      </div>
       ${checkbox(w.n, "casa", "Fizemos o encontro em casa")}
     </section>`;
   }
@@ -517,7 +508,7 @@
 
       <div class="cartao privacidade">
         <h2 class="titulo-serif">Seu progresso</h2>
-        <p>As marcações de “concluído” e as anotações ficam salvas apenas neste aparelho e navegador — nada é enviado para a internet.</p>
+        <p>As marcações de “concluído” ficam salvas apenas neste aparelho e navegador — nada é enviado para a internet.</p>
         <button class="btn btn-secundario" id="limpar">Apagar meu progresso neste aparelho</button>
       </div>
       <p class="nota-rodape">Edição para leitura individual, familiar e comunitária. Referências bíblicas apresentadas sem fixação de uma tradução específica.</p>
@@ -582,16 +573,8 @@
     }
   });
 
-  let notaTimer;
   app.addEventListener("input", (e) => {
     const t = e.target;
-    if (t.matches("textarea[data-nota]")) {
-      const n = t.dataset.n;
-      store.notas[n] = store.notas[n] || {};
-      store.notas[n][t.dataset.nota] = t.value;
-      clearTimeout(notaTimer);
-      notaTimer = setTimeout(salvar, 300);
-    }
     if (t.id === "busca") {
       const blocoAtivo = (document.querySelector(".chip.ativo") || {}).dataset?.bloco || "";
       document.getElementById("resultado").innerHTML = listaSemanas(situacao(), blocoAtivo, t.value);
@@ -623,8 +606,8 @@
       return;
     }
     if (e.target.id === "limpar") {
-      if (confirm("Apagar todas as marcações e anotações deste aparelho?")) {
-        store = { feito: {}, notas: {} }; salvar(); toast("Progresso apagado."); rota();
+      if (confirm("Apagar todas as marcações deste aparelho?")) {
+        store = { feito: {} }; salvar(); toast("Progresso apagado."); rota();
       }
     }
   });

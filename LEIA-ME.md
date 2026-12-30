@@ -7,8 +7,8 @@ Site estático (sem banco de dados, sem login) para acompanhar o lecionário **T
 - **Início**: logo, contagem para o início, card da semana atual, números (52 / 260 / 52), como funciona, linha do ano com os 52 domingos e os 7 blocos bíblicos.
 - **Hoje**: abre direto o conteúdo do dia (domingo → mensagem; segunda a sexta → devocional; sábado → Descobertas em Casa).
 - **Semanas**: lista das 52 semanas por mês, com busca e filtro por bloco.
-- **Página da semana**: arte, mensagem de domingo **com o link da pregação**, fio da redenção, os 5 devocionais, Descobertas em Casa (com campos de anotação) e oração da semana.
-- Marcação de “concluído” e anotações salvas **só no aparelho** da pessoa (localStorage).
+- **Página da semana**: arte, mensagem de domingo **com o link da pregação**, fio da redenção, os 5 devocionais, Descobertas em Casa e oração da semana.
+- Marcação de “concluído” salva **só no aparelho** da pessoa (localStorage).
 - Funciona offline depois da primeira visita e pode ser “instalado” na tela inicial do celular.
 
 ## Estrutura
