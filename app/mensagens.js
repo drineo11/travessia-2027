@@ -11,26 +11,26 @@
   Os textos do devocional vêm de data.js (gerado pela planilha/lecionário) e não precisam ser editados aqui.
 */
 window.TRAVESSIA_MENSAGENS = {
-  1: { link: "", pregador: "", imagem: "assets/semanas/01-adao.jpg", outros: [] }, // 03/01 · Adão
-  2: { link: "", pregador: "", imagem: "assets/semanas/02-noe.jpg", outros: [] }, // 10/01 · Noé
-  3: { link: "", pregador: "", imagem: "assets/semanas/03-abraao.jpg", outros: [] }, // 17/01 · Abraão
-  4: { link: "", pregador: "", imagem: "", outros: [] }, // 24/01 · Isaque
-  5: { link: "", pregador: "", imagem: "", outros: [] }, // 31/01 · Jacó (Israel)
-  6: { link: "", pregador: "", imagem: "", outros: [] }, // 07/02 · José
-  7: { link: "", pregador: "", imagem: "", outros: [] }, // 14/02 · Moisés
-  8: { link: "", pregador: "", imagem: "", outros: [] }, // 21/02 · Arão
-  9: { link: "", pregador: "", imagem: "", outros: [] }, // 28/02 · Josué
-  10: { link: "", pregador: "", imagem: "", outros: [] }, // 07/03 · Sansão
-  11: { link: "", pregador: "", imagem: "", outros: [] }, // 14/03 · Rute
-  12: { link: "", pregador: "", imagem: "", outros: [] }, // 21/03 · Samuel
-  13: { link: "", pregador: "", imagem: "", outros: [] }, // 28/03 · Davi (Salmos)
-  14: { link: "", pregador: "", imagem: "", outros: [] }, // 04/04 · Asafe
-  15: { link: "", pregador: "", imagem: "", outros: [] }, // 11/04 · Salomão (Provérbios)
-  16: { link: "", pregador: "", imagem: "", outros: [] }, // 18/04 · Coélet (Eclesiastes)
-  17: { link: "", pregador: "", imagem: "", outros: [] }, // 25/04 · Sulamita (Cantares)
-  18: { link: "", pregador: "", imagem: "", outros: [] }, // 02/05 · Jó
-  19: { link: "", pregador: "", imagem: "", outros: [] }, // 09/05 · Elias
-  20: { link: "", pregador: "", imagem: "", outros: [] }, // 16/05 · Ezequias
+  1: { link: "", pregador: "", imagem: "assets/semanas/01-adao.webp", outros: [] }, // 03/01 · Adão
+  2: { link: "", pregador: "", imagem: "assets/semanas/02-noe.webp", outros: [] }, // 10/01 · Noé
+  3: { link: "", pregador: "", imagem: "assets/semanas/03-abraao.webp", outros: [] }, // 17/01 · Abraão
+  4: { link: "", pregador: "", imagem: "assets/semanas/04-isaque.webp", outros: [] }, // 24/01 · Isaque
+  5: { link: "", pregador: "", imagem: "assets/semanas/05-jaco.webp", outros: [] }, // 31/01 · Jacó (Israel)
+  6: { link: "", pregador: "", imagem: "assets/semanas/06-jose.webp", outros: [] }, // 07/02 · José
+  7: { link: "", pregador: "", imagem: "assets/semanas/07-moises.webp", outros: [] }, // 14/02 · Moisés
+  8: { link: "", pregador: "", imagem: "assets/semanas/08-arao.webp", outros: [] }, // 21/02 · Arão
+  9: { link: "", pregador: "", imagem: "assets/semanas/09-josue.webp", outros: [] }, // 28/02 · Josué
+  10: { link: "", pregador: "", imagem: "assets/semanas/10-sansao.webp", outros: [] }, // 07/03 · Sansão
+  11: { link: "", pregador: "", imagem: "assets/semanas/11-rute.webp", outros: [] }, // 14/03 · Rute
+  12: { link: "", pregador: "", imagem: "assets/semanas/12-samuel.webp", outros: [] }, // 21/03 · Samuel
+  13: { link: "", pregador: "", imagem: "assets/semanas/13-davi.webp", outros: [] }, // 28/03 · Davi (Salmos)
+  14: { link: "", pregador: "", imagem: "assets/semanas/14-asafe.webp", outros: [] }, // 04/04 · Asafe
+  15: { link: "", pregador: "", imagem: "assets/semanas/15-salomao.webp", outros: [] }, // 11/04 · Salomão (Provérbios)
+  16: { link: "", pregador: "", imagem: "assets/semanas/16-coelet.webp", outros: [] }, // 18/04 · Coélet (Eclesiastes)
+  17: { link: "", pregador: "", imagem: "assets/semanas/17-sulamita.webp", outros: [] }, // 25/04 · Sulamita (Cantares)
+  18: { link: "", pregador: "", imagem: "assets/semanas/18-jo.webp", outros: [] }, // 02/05 · Jó
+  19: { link: "", pregador: "", imagem: "assets/semanas/19-elias.webp", outros: [] }, // 09/05 · Elias
+  20: { link: "", pregador: "", imagem: "assets/semanas/20-ezequias.webp", outros: [] }, // 16/05 · Ezequias
   21: { link: "", pregador: "", imagem: "", outros: [] }, // 23/05 · Josias
   22: { link: "", pregador: "", imagem: "", outros: [] }, // 30/05 · Isaías
   23: { link: "", pregador: "", imagem: "", outros: [] }, // 06/06 · Jeremias

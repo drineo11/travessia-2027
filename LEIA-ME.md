@@ -20,9 +20,10 @@ app/                 ← esta é a pasta que vai para a hospedagem
   app.js
   data.js            ← conteúdo das 52 semanas (gerado automaticamente)
   mensagens.js       ← LINKS DAS MENSAGENS (editar aqui)
-  assets/semanas/    ← artes de cada semana (ex.: 04-isaque.jpg)
+  assets/semanas/    ← artes de cada semana (ex.: 04-isaque.webp)
 tools/
   build_data.py      ← regenera app/data.js a partir do PDF final e da planilha
+  build_capas.py     ← prepara as artes da pasta CAPAS/
   serve.js           ← servidor local para testes
 ```
 
@@ -31,7 +32,7 @@ tools/
 Abra `app/mensagens.js` e preencha a linha da semana:
 
 ```js
-4: { link: "https://youtu.be/XXXXXXXXXXX", pregador: "Pr. Fulano", imagem: "assets/semanas/04-isaque.jpg", outros: [] },
+4: { link: "https://youtu.be/XXXXXXXXXXX", pregador: "Pr. Fulano", imagem: "assets/semanas/04-isaque.webp", outros: [] },
 ```
 
 - Link do YouTube aparece com o vídeo incorporado na página; qualquer outro link (Spotify, Drive…) vira um botão.
@@ -41,7 +42,13 @@ Abra `app/mensagens.js` e preencha a linha da semana:
 
 ## Adicionar a arte de uma semana
 
-Salve a imagem (formato 16:9, como as artes de Adão, Noé e Abraão) em `app/assets/semanas/` e coloque o caminho em `imagem` no `mensagens.js`. Sem imagem, a página mostra uma capa tipográfica automática.
+Coloque a imagem original (16:9) na pasta `CAPAS/` com o nome `21 - JOSIAS.png` (número da semana, traço, personagem) e rode na pasta Travessia:
+
+```powershell
+python tools/build_capas.py
+```
+
+O script gera a versão leve e preenche o campo `imagem` no `mensagens.js`. Semanas sem imagem mostram uma capa tipográfica automática.
 
 ## Atualizar o conteúdo do devocional
 
