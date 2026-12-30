@@ -1,197 +1,198 @@
-"""Gera app/data.js a partir do lecionário (.docx) e da planilha de séries (.xlsx).
+"""Gera app/data.js a partir do lecionário final (.pdf) e da planilha de séries (.xlsx).
 
 Uso (na pasta Travessia):
     python tools/build_data.py
 
-Rode de novo sempre que o .docx ou a planilha forem atualizados.
+O PDF final é a fonte de todos os textos. A planilha fornece só o mês e o bloco bíblico.
+Precisa do pdftotext, que já vem com o Git para Windows.
 Os links das mensagens NÃO ficam aqui: ficam em app/mensagens.js.
 """
 import json
 import re
-import sys
-from datetime import timedelta
+import shutil
+import subprocess
+from datetime import date, timedelta
 from pathlib import Path
 
-import docx
 import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent
-DOCX = next(ROOT.glob("*Travessia_2027*.docx"))
-XLSX = next(ROOT.glob("Series 2027*.xlsx"))
+PDF = ROOT / "Travessia_2027_Lecionario_A5.pdf"
+XLSX = ROOT / "Series 2027 oficial.xlsx"
 OUT = ROOT / "app" / "data.js"
 
+INICIO = date(2027, 1, 3)
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+MES = "(?:%s)" % "|".join(m.upper() for m in MESES)
+SIGLAS = ["SEG", "TER", "QUA", "QUI", "SEX"]
 DIAS = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta"]
+MOVIMENTOS = ["CENÁRIO", "CHAMADO", "TENSÃO", "EIXO DA REDENÇÃO", "ECO NAS ESCRITURAS"]
+# referência bíblica: "Gn 3:1–24", "1Pe 3:18–22", "Êx 3:1–12; 12:1–14", "Fm 8–21"
+REF = r"[1-3]?\s?[A-ZÊ][a-zêéíôãó]+\s\d[\d:–\-,; ]*(?:[1-3]?\s?[A-ZÊ][a-zêéíôãó]+\s\d[\d:–\-,; ]*)*"
+
+
+# Erros de digitação do PDF final, corrigidos só no app: (semana, como está, como fica)
+CORRECOES = [
+    (3, "Dêem um passo", "Deem um passo"),
+    (15, "descrição da a origem", "descrição da origem"),
+    (28, "e dúvida de que vale", "e duvida de que vale"),
+    (31, "Vinde, pois e reedifiquemos", "Vinde, pois, e reedifiquemos"),
+    (35, "de ascenção para", "de ascensão para"),
+]
 
 
 def clean(s):
-    return re.sub(r"[ \t ]+", " ", s).strip()
+    s = re.sub(r"\s+", " ", s).strip()
+    return re.sub(r"(?<=\w)- (?=\w)", "-", s)  # palavra com hífen quebrada no fim da linha
 
 
-def read_sheet():
-    wb = openpyxl.load_workbook(XLSX, data_only=True)
-    ws = wb["52 Domingos 2027"]
-    rows = {}
-    for r in ws.iter_rows(min_row=4, values_only=True):
-        if not isinstance(r[0], (int, float)):
-            continue
-        n = int(r[0])
-        rows[n] = {
-            "data": r[1].date(),
-            "mes": r[2],
-            "bloco": r[3],
-            "personagem": clean(r[4] or ""),
-            "passagem": clean(r[5] or ""),
-            "temaPlanilha": clean(r[6] or ""),
-            "elo": clean(r[7] or ""),
-            "pregador": clean(r[8] or "") if r[8] else "",
-        }
-    return rows
-
-
-def parse_paragraphs(d):
-    lines = [p.text for p in d.paragraphs if p.text.strip()]
-    weeks = {}
-    i = 0
-    while i < len(lines):
-        m = re.match(r"\s*SEMANA\s+(\d+)\s+/\s+(.+)", lines[i])
-        if not m:
-            i += 1
-            continue
-        n = int(m.group(1))
-        # bloco vai até o próximo cabeçalho "TRAVESSIA  •"
-        j = i + 1
-        block = []
-        while j < len(lines) and not lines[j].startswith("TRAVESSIA  •  NOSSOS PASSOS"):
-            block.append(lines[j])
-            j += 1
-        w = weeks.setdefault(n, {"nomeDoc": clean(m.group(2))})
-        if "domingo" not in w:
-            w["domingo"] = parse_sunday(block)
-        else:
-            w["casa"] = parse_home(block)
-        i = j
-    return weeks
-
-
-def parse_sunday(block):
-    out = {"tema": clean(block[0]), "texto": "", "subtitulo": "", "fio": ""}
-    for k, l in enumerate(block):
-        if l.startswith("TEXTO-BASE DA SEMANA"):
-            rest = l[len("TEXTO-BASE DA SEMANA"):]
-            parts = rest.split("•", 1)
-            out["texto"] = clean(parts[0])
-            if len(parts) > 1:
-                out["subtitulo"] = clean(parts[1])
-        if l.strip() == "FIO DA REDENÇÃO" and k + 1 < len(block):
-            out["fio"] = clean(block[k + 1])
-    return out
-
-
-def parse_home(block):
-    out = {"titulo": clean(block[0]), "leitura": "", "comecar": "", "abrir": "",
-           "perguntas": [], "pratica": {"titulo": "", "texto": ""}, "missao": "", "oracao": ""}
-    sec = None
-    for l in block[1:]:
-        s = l.strip()
-        if s.startswith("DESCOBERTAS EM CASA"):
-            m = re.search(r"Leitura:\s*(.+)$", s)
-            out["leitura"] = clean(m.group(1)) if m else ""
-            continue
-        m = re.match(r"^([1-5])\s{2,}(.+)$", s)
-        if m and m.group(2).isupper():
-            sec = int(m.group(1))
-            continue
-        if s in ("A DESCOBERTA QUE QUEREMOS GUARDAR", "POR QUEM VAMOS ORAR"):
-            sec = None
-            continue
-        if sec == 1:
-            out["comecar"] = clean(s)
-        elif sec == 2:
-            out["abrir"] = clean(s)
-        elif sec == 3:
-            out["perguntas"].append(clean(re.sub(r"^\d+\.\s*", "", s)))
-        elif sec == 4:
-            parts = re.split(r"\.\s{2,}", s, maxsplit=1)
-            if len(parts) != 2:
-                m = re.match(r"^([^.]{3,40})\.\s+(.+)$", s)
-                parts = [m.group(1), m.group(2)] if m else [s]
-            if len(parts) == 2:
-                out["pratica"] = {"titulo": clean(parts[0]), "texto": clean(parts[1])}
+def corrigir(semana):
+    txt = json.dumps(semana, ensure_ascii=False)
+    for n, errado, certo in CORRECOES:
+        if n == semana["n"]:
+            if errado in txt:
+                txt = txt.replace(errado, certo)
             else:
-                out["pratica"] = {"titulo": "", "texto": clean(s)}
-        elif sec == 5:
-            if s.startswith("Nossa missão"):
-                out["missao"] = clean(s[len("Nossa missão"):])
-            elif s.startswith("Oração da semana"):
-                out["oracao"] = clean(s[len("Oração da semana"):])
+                print(f"aviso: correção da semana {n} não é mais necessária: {errado!r}")
+    return json.loads(txt)
+
+
+def pdf_pages():
+    exe = shutil.which("pdftotext") or r"C:\Program Files\Git\mingw64\bin\pdftotext.exe"
+    raw = subprocess.run([exe, "-layout", "-enc", "UTF-8", str(PDF), "-"],
+                         capture_output=True, check=True).stdout
+    return raw.decode("utf-8").split("\f")
+
+
+def sem_calendario(linha):
+    """Remove o mini calendário e a aba do mês, impressos ao lado do cabeçalho."""
+    l = re.sub(rf"\s+{MES}(?:[–-]{MES})? 20\d\d(?:/20\d\d)?(?:\s+{MES})?\s*$", "", linha)
+    l = re.sub(rf"^{MES}\s{{1,}}(?=SEMANA)", "", l)
+    l = re.sub(r"(?:^|\s{2,})D S T Q\s?Q S S\s*$", "", l)
+    l = re.sub(r"(?:^|\s{2,})[\d ]{7,}$", "", l)
+    return l.strip()
+
+
+def linhas(pagina):
+    ls = [l.rstrip() for l in pagina.splitlines() if l.strip()]
+    if re.fullmatch(r"\s*\d+", ls[-1]):  # número da página
+        ls.pop()
+    return ls
+
+
+def parse_cabecalho(ls):
+    """['SEMANA 38 / JOÃO (O APÓSTOLO)', ...resto] -> (número, resto sem o nome)."""
+    m = re.match(r"SEMANA (\d+) / (.+)", ls[0])
+    resto = ls[1:]
+    nome = m.group(2)
+    while resto and (nome.count("(") > nome.count(")") or resto[0].startswith("(")):
+        nome += " " + resto.pop(0)
+    return int(m.group(1)), clean(nome), resto
+
+
+def parse_domingo(pagina):
+    ls = linhas(pagina)
+    k = next(i for i, l in enumerate(ls) if re.search(r"S\s?E\s?M\s?A\s?N\s?A\s+" + REF, l) and "B A S E" in l)
+    n, nome, tema = parse_cabecalho([x for x in map(sem_calendario, ls[:k]) if x])
+    j = next(i for i, l in enumerate(ls) if re.match(r"\s*SEG\s", l))
+    base = re.sub(r"^.*?S\s?E\s?M\s?A\s?N\s?A\s+(?=[1-3A-ZÊ])", "", clean(" ".join(ls[k:j])))
+    m = re.match(rf"({REF})(.*)$", base)
+    texto, sub = clean(m.group(1)), clean(m.group(2)).lstrip("• ")
+    out = {"n": n, "personagem": nome, "tema": clean(" ".join(tema)), "texto": texto,
+           "subtitulo": sub[:1].upper() + sub[1:], "dias": []}
+
+    inicios = [i for i, l in enumerate(ls) if re.match(rf"\s*(?:{'|'.join(SIGLAS)})\s{{2,}}", l)]
+    assert len(inicios) == 5, (n, inicios)
+    for d, ini in enumerate(inicios):
+        bloco = ls[ini:(inicios + [len(ls)])[d + 1]]
+        m = re.match(rf"\s*{SIGLAS[d]}\s+{MOVIMENTOS[d]}\s+({REF})$", bloco[0])
+        assert m, (n, bloco[0])
+        dia = INICIO + timedelta(days=7 * (n - 1) + d + 1)
+        m2 = re.match(rf"\s*(\d\d) ({MES})\s+(.+)$", bloco[1])
+        assert m2 and int(m2.group(1)) == dia.day and m2.group(2).lower() == MESES[dia.month - 1], (n, bloco[1])
+        corpo = [l.strip() for l in bloco[2:]]
+        a = next(i for i, l in enumerate(corpo) if l.startswith("DESCOBRIR "))
+        b = next(i for i, l in enumerate(corpo) if l.startswith("VIVER "))
+        out["dias"].append({
+            "movimento": MOVIMENTOS[d], "titulo": clean(m2.group(3)), "leitura": clean(m.group(1)),
+            "reflexao": clean(" ".join(corpo[:a])),
+            "descobrir": clean(" ".join(corpo[a:b]))[len("DESCOBRIR "):],
+            "viver": clean(" ".join(corpo[b:]))[len("VIVER "):],
+            "dia": DIAS[d], "data": dia.isoformat(),
+        })
     return out
 
 
-def parse_day(text):
-    ls = [l for l in text.split("\n") if l.strip()]
-    m = re.match(r"^(\S+)\s+/\s+(.+?)\s{3,}(.+)$", ls[0])
-    mov, titulo = clean(m.group(2)), clean(m.group(3))
-    leitura = clean(ls[1].replace("LEITURA", "", 1))
-    corpo = clean(" ".join(ls[2:-1]))
-    m2 = re.match(r"^Descobrir\s+(.+?)\s+Viver\s+(.+)$", ls[-1].strip())
-    return {"movimento": mov, "titulo": titulo, "leitura": leitura, "reflexao": corpo,
-            "descobrir": clean(m2.group(1)), "viver": clean(m2.group(2))}
+def parse_casa(pagina):
+    ls = [l.strip() for l in linhas(pagina)]
+    marcos = ["FIO DA REDENÇÃO", "1 COMEÇAR", "2 ABRIR A BÍBLIA", "3 DESCOBRIR JUNTOS",
+              "4 COLOCAR EM PRÁTICA", "5 NOSSA MISSÃO E ORAÇÃO", "ORAÇÃO DA SEMANA"]
+    pos = [ls.index(m) for m in marcos]
+    fim = next(i for i, l in enumerate(ls) if l.startswith("A DESCOBERTA QUE QUEREMOS GUARDAR"))
+    assert pos == sorted(pos) and fim > pos[-1]
+    sec = [ls[a + 1:b] for a, b in zip(pos, pos[1:] + [fim])]
+
+    s = next(i for i, l in enumerate(ls) if l.startswith("SEMANA "))
+    n, _, resto = parse_cabecalho([x for x in map(sem_calendario, ls[s:pos[0]]) if x])
+    k = next(i for i, l in enumerate(resto) if l.startswith("Leitura:"))
+
+    perguntas = []
+    for l in sec[3]:
+        m = re.match(rf"{len(perguntas) + 1}\s+(.+)", l)
+        if m:
+            perguntas.append(m.group(1))
+        else:
+            perguntas[-1] += " " + l
+    assert len(perguntas) == 3, n
+    pratica = re.match(r"(.+?[.!?])\s+(.+)$", clean(" ".join(sec[4])))
+    missao = clean(" ".join(sec[5]))
+    assert missao.startswith("Nossa missão ")
+    return n, clean(" ".join(sec[0])), {
+        "titulo": clean(" ".join(resto[:k])),
+        "leitura": clean(" ".join(resto[k:]))[len("Leitura:"):].strip(),
+        "comecar": clean(" ".join(sec[1])), "abrir": clean(" ".join(sec[2])),
+        "perguntas": [clean(p) for p in perguntas],
+        "pratica": {"titulo": pratica.group(1).rstrip("."), "texto": pratica.group(2)},
+        "missao": missao[len("Nossa missão "):],
+        "oracao": clean(" ".join(sec[6])),
+    }
 
 
-def fmt_range(start):
-    end = start + timedelta(days=6)
-    if start.month == end.month:
-        return f"{start.day:02d}–{end.day:02d} {MESES[start.month-1]}"
-    return f"{start.day:02d} {MESES[start.month-1]} – {end.day:02d} {MESES[end.month-1]}"
+def ler_planilha():
+    ws = openpyxl.load_workbook(XLSX, data_only=True)["52 Domingos 2027"]
+    return {int(r[0]): {"mes": r[2], "bloco": r[3], "personagem": clean(r[4])}
+            for r in ws.iter_rows(min_row=4, values_only=True) if isinstance(r[0], (int, float))}
+
+
+def periodo(ini):
+    fim = ini + timedelta(days=6)
+    if ini.month == fim.month:
+        return f"{ini.day:02d}–{fim.day:02d} {MESES[ini.month - 1]}"
+    return f"{ini.day:02d} {MESES[ini.month - 1]} – {fim.day:02d} {MESES[fim.month - 1]}"
 
 
 def main():
-    d = docx.Document(DOCX)
-    sheet = read_sheet()
-    weeks = parse_paragraphs(d)
-    tables = [t.cell(0, 0).text for t in d.tables]
-    assert len(tables) == 52 * 6, len(tables)
-    assert len(weeks) == 52, len(weeks)
-
+    paginas = [p for p in pdf_pages() if re.search(r"SEMANA \d+ / ", p)]
+    assert len(paginas) == 104, len(paginas)
+    planilha = ler_planilha()
     data = []
-    for n in range(1, 53):
-        chunk = tables[(n - 1) * 6:(n - 1) * 6 + 6]
-        assert chunk[5].startswith("ENCONTRO"), (n, chunk[5][:40])
-        dias = []
-        for k, t in enumerate(chunk[:5]):
-            day = parse_day(t)
-            day["dia"] = DIAS[k]
-            day["data"] = (sheet[n]["data"] + timedelta(days=k + 1)).isoformat()
-            dias.append(day)
-        w, s = weeks[n], sheet[n]
-        casa = w["casa"]
-        casa["data"] = (s["data"] + timedelta(days=6)).isoformat()
-        data.append({
-            "n": n,
-            "domingo": s["data"].isoformat(),
-            "periodo": fmt_range(s["data"]),
-            "mes": s["mes"],
-            "bloco": s["bloco"],
-            "personagem": s["personagem"],
-            "tema": w["domingo"]["tema"],
-            "texto": w["domingo"]["texto"] or s["passagem"],
-            "subtitulo": w["domingo"]["subtitulo"],
-            "fio": w["domingo"]["fio"],
-            "elo": s["elo"],
-            "dias": dias,
-            "casa": casa,
-        })
-        for key in ("comecar", "abrir", "missao", "oracao"):
-            if not casa[key]:
-                print(f"aviso: semana {n} sem '{key}'", file=sys.stderr)
-        if len(casa["perguntas"]) != 3:
-            print(f"aviso: semana {n} com {len(casa['perguntas'])} perguntas", file=sys.stderr)
-
-    js = "/* Gerado por tools/build_data.py — não edite à mão. */\nwindow.TRAVESSIA_SEMANAS = " + \
-        json.dumps(data, ensure_ascii=False, indent=1) + ";\n"
-    OUT.write_text(js, encoding="utf-8")
-    print(f"ok: {len(data)} semanas -> {OUT}")
+    for i in range(52):
+        w = parse_domingo(paginas[2 * i])
+        n, fio, casa = parse_casa(paginas[2 * i + 1])
+        assert w["n"] == n == i + 1, (w["n"], n, i + 1)
+        s = planilha[n]
+        # no PDF o nome vem em maiúsculas; a planilha dá a grafia normal
+        assert s["personagem"].upper() == w["personagem"], (s["personagem"], w["personagem"])
+        dom = INICIO + timedelta(days=7 * i)
+        casa["data"] = (dom + timedelta(days=6)).isoformat()
+        data.append(corrigir({
+            "n": n, "domingo": dom.isoformat(), "periodo": periodo(dom), "mes": s["mes"], "bloco": s["bloco"],
+            "personagem": s["personagem"], "tema": w["tema"], "texto": w["texto"], "subtitulo": w["subtitulo"],
+            "fio": fio, "dias": w["dias"], "casa": casa,
+        }))
+    OUT.write_text("/* Gerado por tools/build_data.py — não edite à mão. */\nwindow.TRAVESSIA_SEMANAS = "
+                   + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+    print(f"ok: {len(data)} semanas -> {OUT.name}")
 
 
 if __name__ == "__main__":

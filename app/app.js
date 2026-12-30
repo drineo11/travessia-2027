@@ -315,7 +315,7 @@
     <section class="secao">
       <div class="secao-cab">
         <span class="sobretitulo">A história em 7 blocos</span>
-        <h2 class="titulo-secao">Um só Redentor. Muitas histórias.</h2>
+        <h2 class="titulo-secao">Muitas histórias. Um único Redentor.</h2>
         ${onda("onda-titulo")}
       </div>
       <div class="blocos">
@@ -358,7 +358,7 @@
       </div>
       ${capa(w)}
       <header class="semana-cab">
-        <p class="sobretitulo">Semana ${pad(w.n)} de 52 • ${esc(w.periodo)} 2027 • ${esc(w.bloco)}</p>
+        <p class="sobretitulo">Semana ${pad(w.n)} de 52 • ${esc(w.periodo)} ${w.casa.data.startsWith("2028") ? "2027/2028" : "2027"} • ${esc(w.bloco)}</p>
         <h1>${esc(w.personagem)}</h1>
         <div class="semana-prog" data-prog-semana="${n}">${anel(progressoSemana(n), ITENS.length, 36)} <span>${progressoSemana(n)} de ${ITENS.length} passos nesta semana</span></div>
       </header>
@@ -376,7 +376,6 @@
           <section class="fio">
             <span class="rotulo-simples">Fio da redenção</span>
             <p>${esc(w.fio)}</p>
-            ${w.elo && w.elo !== w.fio ? `<p class="elo">${esc(w.elo)}</p>` : ""}
           </section>
 
           <section class="devocionais" aria-labelledby="tit-dev">
@@ -485,18 +484,20 @@
       ${onda("onda-titulo")}
       <div class="texto">
         <p>Travessia é a caminhada conjunta da Igreja Aliança Cristã e Missionária em São José dos Campos em 2027. Aliança Jardins e Aliança Vista Verde percorrem 52 semanas das Escrituras, da criação à nova criação, contemplando a obra redentora de Deus em Cristo.</p>
+        <p>A cada domingo, a Palavra anuncia um episódio da história da redenção. Nos dias seguintes, retomamos essa mensagem em pequenas leituras e reflexões; em casa, compartilhamos o que descobrimos e procuramos vivê-lo.</p>
         <p>Quando abrimos a Bíblia, descobrimos que Deus conduz a história da redenção por meio de promessas, encontros e pessoas reais. De Gênesis a Apocalipse, as Escrituras nos mostram o único Salvador, Jesus Cristo, em quem o propósito de Deus encontra seu cumprimento.</p>
         <p>Em 2027, nossa caminhada começa a cada domingo, com a pregação do texto bíblico. De segunda a sexta, voltamos à Palavra com reflexões breves. Em um dia escolhido pela família — sugerimos o sábado —, abrimos espaço para conversar, descobrir e orar juntos.</p>
         <p>O objetivo não é cumprir uma tarefa religiosa nem acumular histórias. Desejamos conhecer mais profundamente a Cristo, permitir que sua graça transforme nossas atitudes e participar da missão de anunciá-lo em nossos relacionamentos.</p>
         <p>Talvez nem todos consigam acompanhar todas as leituras. Recomece sem culpa. O importante é manter a Bíblia aberta, o coração disposto e os pés no caminho de Jesus.</p>
-        <p class="assinatura">Equipe pastoral • Igreja Aliança Cristã e Missionária em São José dos Campos</p>
+        <p class="assinatura">Muitas histórias – Um único Redentor – Uma caminhada de fé. • Hebreus 12:1–2</p>
+        <p class="assinatura">Equipe pastoral • Igreja Aliança Cristã e Missionária em São José dos Campos<br>Nossa missão: Anunciar o reino de Deus por meio de relacionamentos orientados pela Palavra.</p>
       </div>
 
       <div class="sobre-grade">
         <article class="cartao">
           <h2 class="titulo-serif">Como foi organizado</h2>
-          <p>O percurso, os personagens, os textos das pregações, as cinco leituras bíblicas e as orações semanais seguem o lecionário “A História da Redenção”, elaborado pelo pastor Wilson. As reflexões, perguntas e encontros “Descobertas em Casa” ampliam essa proposta para a vida cotidiana.</p>
-          <p>As leituras de segunda a sexta retomam cinco movimentos: <strong>cenário</strong>, <strong>chamado</strong>, <strong>tensão</strong>, <strong>eixo da redenção</strong> e <strong>eco nas Escrituras</strong>.</p>
+          <p>O percurso, os personagens, os textos das pregações, as cinco leituras bíblicas e as orações semanais seguem o lecionário “A História da Redenção”, elaborado pela Equipe pastoral da Aliança São José dos Campos. As reflexões, perguntas e encontros “Descobertas em Casa” ampliam essa proposta para a vida cotidiana.</p>
+          <p>As leituras de segunda a sexta atravessam cinco movimentos: <strong>cenário</strong>, <strong>chamado</strong>, <strong>tensão</strong>, <strong>eixo da redenção</strong> e <strong>eco nas Escrituras</strong>.</p>
         </article>
         <article class="cartao">
           <h2 class="titulo-serif">Duas comunidades, uma caminhada</h2>
@@ -504,7 +505,8 @@
         </article>
         <article class="cartao">
           <h2 class="titulo-serif">Descobertas em Casa</h2>
-          <p>Separem cerca de 15 a 20 minutos: acolhimento (2), leitura da Bíblia (4), conversa (5), atividade prática (5) e oração (2). O encontro pode ocorrer no dia que for melhor para a casa; sábado é uma sugestão, não uma obrigação.</p>
+          <p>O encontro pode ocorrer no dia que for melhor para a casa; sábado é uma sugestão, não uma obrigação. Lembrete: os devocionais de “Descobertas em Casa” levam em conta o conteúdo da semana toda; tenham isso em mente ao preparar esse momento.</p>
+          <p>Separem cerca de 15 a 20 minutos: acolhimento (2), leitura da Bíblia (4), conversa (5), atividade prática (5) e oração (2). Os tempos são orientativos. O texto-base é a passagem de preparação escolhida pela equipe pastoral da Aliança São José dos Campos.</p>
         </article>
       </div>
 

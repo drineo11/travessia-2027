@@ -11,13 +11,12 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Gn 3:1–24",
   "subtitulo": "Criados para comunhão, buscados pela graça.",
   "fio": "A queda traz fratura, mas Deus já anuncia o Descendente que esmagará a serpente e veste o pecador com graça.",
-  "elo": "A queda, a primeira promessa do descendente que esmagará a serpente e a cobertura pela graça.",
   "dias": [
    {
     "movimento": "CENÁRIO",
     "titulo": "Nosso valor não começa no desempenho",
     "leitura": "Gn 1:26–31; 2:15–18",
-    "reflexao": "Fomos criados à imagem de Deus e recebemos dele dignidade e responsabilidade. Nosso valor não depende das conquistas, e o próximo também merece respeito.",
+    "reflexao": "Fomos criados à imagem de Deus e recebemos dele dignidade e responsabilidade. Nosso valor não depende das conquistas, mas de como fomos criados.",
     "descobrir": "Tenho reconhecido essa dignidade nos outros?",
     "viver": "Trate alguém com atenção.",
     "dia": "Segunda",
@@ -91,10 +90,9 @@ window.TRAVESSIA_SEMANAS = [
   "bloco": "Pentateuco",
   "personagem": "Noé",
   "tema": "Corações íntegros em tempos corrompidos",
-  "texto": "Gn 6:1-22; 8:20–22",
+  "texto": "Gn 6:1–22; 8:20–22",
   "subtitulo": "Graça, juízo e fidelidade de Deus.",
   "fio": "Em meio ao juízo sobre a maldade, a graça providencia refúgio na arca e preserva a linhagem da promessa.",
-  "elo": "O juízo sobre a maldade, o refúgio na arca e a aliança de preservação para a história continuar.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -150,7 +148,7 @@ window.TRAVESSIA_SEMANAS = [
   "casa": {
    "titulo": "Gratidão depois da tempestade",
    "leitura": "Gn 8:20–22; 9:12–17",
-   "comecar": "Qual lembrança deste ano faz vocês agradecerem a Deus?",
+   "comecar": "Qual lembrança recente faz vocês agradecerem a Deus?",
    "abrir": "O altar de gratidão e a aliança fiel de Deus que não abandona a criação.",
    "perguntas": [
     "O que Noé faz logo depois de sair da arca?",
@@ -177,7 +175,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Gn 22:1–14",
   "subtitulo": "Um chamado e uma promessa para as nações.",
   "fio": "O Deus que chama pela fé provê o substituto no monte, antecipando o Cordeiro de Deus que morre em nosso lugar.",
-  "elo": "A promessa de abençoar todas as nações e a provisão substitutiva no monte.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -244,7 +241,7 @@ window.TRAVESSIA_SEMANAS = [
     "titulo": "Um passo de confiança",
     "texto": "Cada pessoa escreve ou desenha uma preocupação e um passo responsável que pode dar. Orem juntos, reconhecendo o que depende de Deus."
    },
-   "missao": "Dêem um passo concreto de obediência e encorajem alguém que está esperando.",
+   "missao": "Deem um passo concreto de obediência e encorajem alguém que está esperando.",
    "oracao": "Ensina-me a dar passos de fé na Tua palavra, Senhor; mostra-me cada vez mais Cristo como o Cordeiro que Tu mesmo providenciaste para a minha redenção.",
    "data": "2027-01-23"
   }
@@ -260,7 +257,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Gn 26:1–6",
   "subtitulo": "Deus é fiel e nos ensina a viver em paz.",
   "fio": "A promessa feita a Abraão permanece firme na vida de Isaque, porque Deus é fiel. A busca de paz nos lembra da paz e da vida que Cristo oferece.",
-  "elo": "A fidelidade de Deus mantendo viva a aliança e a mansidão que antecipa o Filho.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -286,7 +282,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "TENSÃO",
     "titulo": "Nem toda disputa precisa virar guerra",
     "leitura": "Gn 26:12–22",
-    "reflexao": "Isaque enfrentou inveja e conflitos pelos poços. Em vez de revidar a cada provocação, buscou outro caminho, sem negar a necessidade de limites.",
+    "reflexao": "Isaque enfrentou inveja e conflitos pelos poços. Em vez de revidar a cada provocação, buscou outro caminho, e estabeleceu paz em vez de guerra naquele lugar.",
     "descobrir": "Tenho procurado vencer ou construir paz?",
     "viver": "Ouça antes de responder.",
     "dia": "Quarta",
@@ -306,7 +302,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "A graça não é um sobrenome",
     "leitura": "Rm 9:6–12",
-    "reflexao": "Paulo lembra que a promessa depende da iniciativa de Deus, não de parentesco ou mérito. A fé pede resposta pessoal à graça.",
+    "reflexao": "Paulo lembra que a promessa depende da iniciativa de Deus, não de parentesco ou mérito. A fé leva a uma resposta pessoal à graça.",
     "descobrir": "Minha confiança é pessoal ou apenas tradição?",
     "viver": "Converse sobre o que você crê.",
     "dia": "Sexta",
@@ -325,7 +321,7 @@ window.TRAVESSIA_SEMANAS = [
    ],
    "pratica": {
     "titulo": "Uma ponte de paz",
-    "texto": "Em uma folha, desenhem uma ponte. Escrevam de um lado “distância” e do outro “paz”. Digam atitudes de escuta, respeito e perdão que podem ajudar a aproximar pessoas."
+    "texto": "Em uma folha, desenhem uma ponte. Escrevam na ponte atitudes de escuta, respeito e perdão que podem servir como ponte para aproximar pessoas."
    },
    "missao": "Procurem uma oportunidade segura de praticar a paz e acolher alguém com respeito.",
    "oracao": "Senhor, em meio às pressões e disputas do dia a dia, faz de mim um instrumento de paz e ajuda-me a beber da água viva que só Jesus oferece.",
@@ -343,13 +339,12 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Gn 32:22–32",
   "subtitulo": "",
   "fio": "Deus transforma o enganador e forma o povo da aliança, antecipando a ponte perfeita entre céu e terra em Cristo.",
-  "elo": "O encontro transformador que molda o povo da aliança (Israel) a partir de alguém falho.",
   "dias": [
    {
     "movimento": "CENÁRIO",
     "titulo": "Atalhos que deixam marcas",
     "leitura": "Gn 25:27–34; 27:1–29",
-    "reflexao": "A rivalidade, o engano e as consequências de tentar forçar a bênção à força.",
+    "reflexao": "A rivalidade, o engano e a tentativa de receber a bênção à força.",
     "descobrir": "Quero controlar resultados a qualquer preço?",
     "viver": "Seja honesto em uma escolha.",
     "dia": "Segunda",
@@ -358,8 +353,8 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "CHAMADO",
     "titulo": "Deus encontra quem foge",
-    "leitura": "Gn 28:10–22",
-    "reflexao": "O sonho em Betel e a escada que liga o céu à terra: \"Estou contigo\".",
+    "leitura": "Gn 27:41–45; 28:10–22",
+    "reflexao": "O sonho em Betel e a escada que liga o céu à terra: “Estou contigo”.",
     "descobrir": "Onde preciso reconhecer a companhia de Deus?",
     "viver": "Recorde uma promessa bíblica.",
     "dia": "Terça",
@@ -368,7 +363,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "TENSÃO",
     "titulo": "Medos de um reencontro",
-    "leitura": "Gn 31:1-21",
+    "leitura": "Gn 31:1–21; 32:1–12",
     "reflexao": "Anos de desgaste e o medo iminente do reencontro com Esaú.",
     "descobrir": "Que conversa estou evitando por medo?",
     "viver": "Ore antes de um reencontro.",
@@ -379,7 +374,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "EIXO DA REDENÇÃO",
     "titulo": "Uma nova identidade",
     "leitura": "Gn 32:22–30",
-    "reflexao": "A luta na madrugada, o quadril deslocado e o novo nome Israel dado pela graça.",
+    "reflexao": "A luta na madrugada, o quadril deslocado e o novo nome Israel dado pela graça marcando um novo momento em sua vida.",
     "descobrir": "O que a graça precisa mudar em meu caráter?",
     "viver": "Peça ajuda para mudar um hábito.",
     "dia": "Quinta",
@@ -407,10 +402,10 @@ window.TRAVESSIA_SEMANAS = [
     "Que atitude pode abrir uma conversa de reconciliação em nossa casa?"
    ],
    "pratica": {
-    "titulo": "Dois lados, uma ponte",
-    "texto": "Desenhem duas margens de um rio e uma ponte entre elas. Em cada margem, escrevam algo que afasta e algo que aproxima as pessoas."
+    "titulo": "Dois lados, um muro",
+    "texto": "Desenhem um muro e pessoas dos dois lados. Escrevam algo que constrói e algo que derruba muros entre as pessoas."
    },
-   "missao": "Se for seguro e adequado, deem um pequeno passo de reconciliação e orem por quem vive um conflito.",
+   "missao": "Deem um pequeno passo de reconciliação e orem por quem vive um conflito.",
    "oracao": "Transforma o meu caráter pela Tua graça, ó Deus; marca-me com a Tua presença e ajuda-me a viver à altura da nova identidade que recebi em Cristo.",
    "data": "2027-02-06"
   }
@@ -426,7 +421,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Gn 45:1–8",
   "subtitulo": "",
   "fio": "Rejeitado pelos irmãos e exaltado para salvar muitos, José é um dos retratos mais claros de Jesus na história.",
-  "elo": "Rejeitado e vendido, mas exaltado para dar vida — um dos maiores retratos de Cristo no AT.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -441,8 +435,8 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "CHAMADO",
     "titulo": "Fiel mesmo no esquecimento",
-    "leitura": "Gn 39:1–10",
-    "reflexao": "Fidelidade na casa de Potifar e na prisão: \"O Senhor estava com José\".",
+    "leitura": "Gn 39:1–10, 19–23",
+    "reflexao": "Fidelidade na casa de Potifar e na prisão: “O Senhor estava com José”.",
     "descobrir": "Sou fiel quando ninguém me observa?",
     "viver": "Faça o bem sem esperar aplauso.",
     "dia": "Terça",
@@ -487,7 +481,7 @@ window.TRAVESSIA_SEMANAS = [
    "perguntas": [
     "Que postura de Cristo aparece em Filipenses 2?",
     "Como a humildade de Jesus ilumina a história de José?",
-    "Qual é um passo possível rumo ao perdão sem negar a dor?"
+    "Qual é um passo possível rumo ao perdão sem a necessidade de negar a dor causada?"
    ],
    "pratica": {
     "titulo": "Palavras que reconstroem",
@@ -509,13 +503,12 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Êx 3:1–12; 12:1–14",
   "subtitulo": "",
   "fio": "O êxodo e a Páscoa apontam para Jesus, o Libertador maior cujo sangue nos tira da escravidão do pecado.",
-  "elo": "O resgate do Egito, a Páscoa e o mediador que aponta para um libertador maior.",
   "dias": [
    {
     "movimento": "CENÁRIO",
-    "titulo": "Deus ouve o clamor",
+    "titulo": "Deus enxerga o sofrimento",
     "leitura": "Êx 1:8–14; 2:11–25",
-    "reflexao": "A opressão no Egito, o clamor do povo e o exílio de Moisés em Midiã.",
+    "reflexao": "A opressão no Egito, o sofrimento do povo e o exílio de Moisés em Midiã.",
     "descobrir": "Percebo as dores de quem está perto?",
     "viver": "Ouça alguém aflito.",
     "dia": "Segunda",
@@ -525,7 +518,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "Chamados apesar do medo",
     "leitura": "Êx 3:1–15",
-    "reflexao": "A sarça ardente que não se consome e a revelação do nome \"Eu Sou\".",
+    "reflexao": "A sarça ardente que não se consome e a revelação do nome “Eu Sou”.",
     "descobrir": "Qual desculpa uso para não obedecer?",
     "viver": "Dê um passo obediente.",
     "dia": "Terça",
@@ -564,7 +557,7 @@ window.TRAVESSIA_SEMANAS = [
   ],
   "casa": {
    "titulo": "O Deus que vai à nossa frente",
-   "leitura": "Êx 14:9–14, 29–31",
+   "leitura": "Êx 12:31; 14:9–14, 29–31",
    "comecar": "Qual situação parece grande demais para as nossas forças?",
    "abrir": "Ver o livramento do Senhor e aprender a confiar no Libertador que vai à frente.",
    "perguntas": [
@@ -574,7 +567,7 @@ window.TRAVESSIA_SEMANAS = [
    ],
    "pratica": {
     "titulo": "Passos no caminho",
-    "texto": "Desenhem um caminho entre dois obstáculos. Cada pessoa cita uma preocupação e coloca uma palavra de confiança ao longo do caminho."
+    "texto": "Desenhem um caminho. Cada pessoa cita uma preocupação e coloca uma palavra de confiança ao longo do caminho."
    },
    "missao": "Orem juntos pelas dificuldades reais e ajudem alguém a dar um passo responsável.",
    "oracao": "Senhor, livra-me de toda escravidão interior e lembra-me sempre que minha segurança não está na minha força, mas no sangue redentor de Jesus, a minha Páscoa.",
@@ -592,7 +585,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Lv 16:1–22",
   "subtitulo": "",
   "fio": "O sacerdócio levítico era sombra; Jesus é o Sumo Sacerdote sem pecado que realizou a expiação definitiva.",
-  "elo": "O ministério sacerdotal e a expiação que prefiguram Jesus, nosso Sumo Sacerdote definitivo.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -659,7 +651,7 @@ window.TRAVESSIA_SEMANAS = [
     "titulo": "Uma porta aberta",
     "texto": "Desenhem uma porta aberta e escrevam ao redor motivos de gratidão por podermos nos aproximar de Deus por Jesus."
    },
-   "missao": "Separem alguns minutos para interceder uns pelos outros com liberdade e respeito.",
+   "missao": "Separem alguns minutos para interceder uns pelos outros com liberdade e amor.",
    "oracao": "Obrigado porque em Jesus tenho um Sumo Sacerdote misericordioso e fiel que carregou definitivamente os meus pecados e me dá livre acesso a Ti.",
    "data": "2027-02-27"
   }
@@ -675,7 +667,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Js 1:1–9; 24:14–15",
   "subtitulo": "",
   "fio": "A fidelidade de Deus na conquista da terra aponta para a herança eterna e o descanso pleno que recebemos em Cristo.",
-  "elo": "A conquista da terra como sombra do descanso e da herança eterna em Cristo.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -758,14 +749,13 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Jz 16:18–30",
   "subtitulo": "",
   "fio": "Mesmo diante de quedas profundas, Deus cumpre Seu livramento, mostrando que a salvação depende da graça, não da força humana.",
-  "elo": "Mesmo com quedas profundas, Deus cumpre o livramento do seu povo em meio à fragilidade humana.",
   "dias": [
    {
     "movimento": "CENÁRIO",
     "titulo": "Um chamado em tempos difíceis",
     "leitura": "Jz 2:8–19; 13:1–5",
     "reflexao": "O ciclo de apostasia e opressão filisteia, e o voto de nazireado anunciado a Sansão.",
-    "descobrir": "Tenho confundido força com autossuficiência?",
+    "descobrir": "Tenho confundido ter força e capacidade com autossuficiência?",
     "viver": "Admita uma necessidade.",
     "dia": "Segunda",
     "data": "2027-03-08"
@@ -794,7 +784,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "EIXO DA REDENÇÃO",
     "titulo": "A oração no limite",
     "leitura": "Jz 16:21–30",
-    "reflexao": "Mesmo cego e preso, a oração por lembrança de Deus e o livramento final operado pelo Senhor.",
+    "reflexao": "Mesmo cego e preso, a oração pedindo a lembrança de Deus e o livramento final operado pelo Senhor.",
     "descobrir": "Consigo pedir ajuda a Deus?",
     "viver": "Ore com sinceridade.",
     "dia": "Quinta",
@@ -841,7 +831,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Rt 1:16–17; 4:13–17",
   "subtitulo": "",
   "fio": "Uma estrangeira é resgatada por graça e inserida na linhagem messiânica, prefigurando a inclusão das nações em Cristo.",
-  "elo": "Uma estrangeira redimida pelo resgatador e inserida na linhagem real de Davi e de Jesus.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -857,7 +846,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "Uma escolha de lealdade",
     "leitura": "Rt 1:8–22",
-    "reflexao": "A escolha radical de Rute: \"O teu povo é o meu povo, e o teu Deus é o meu Deus\".",
+    "reflexao": "A escolha radical de Rute: “O teu povo é o meu povo, e o teu Deus é o meu Deus”.",
     "descobrir": "Como posso demonstrar lealdade?",
     "viver": "Acompanhe alguém.",
     "dia": "Terça",
@@ -924,7 +913,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "1Sm 3:1–10",
   "subtitulo": "",
   "fio": "A escuta fiel da Palavra prepara a unção da linhagem real que culmina em Jesus, o Rei ungido pelo Espírito.",
-  "elo": "O profeta da transição que abre caminho para a monarquia e para o rei ungido pelo Senhor.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -940,7 +928,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "Aprender a ouvir",
     "leitura": "1Sm 3:1–21",
-    "reflexao": "\"Fala, Senhor, porque o teu servo ouve\" — a palavra do Senhor volta a ser ouvida em Israel.",
+    "reflexao": "“Fala, Senhor, porque o teu servo ouve” — a palavra do Senhor volta a ser ouvida em Israel.",
     "descobrir": "Tenho criado espaço para escutar?",
     "viver": "Fique em silêncio diante da Palavra.",
     "dia": "Terça",
@@ -1007,7 +995,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Sl 23:1–6; 2Sm 7:12–16",
   "subtitulo": "",
   "fio": "A promessa do trono eterno e o pastoreio de Deus encontram cumprimento pleno em Jesus, o Bom Pastor e Rei eterno.",
-  "elo": "A aliança davídica e o pastoreio de Deus que encontram cumprimento pleno no Bom Pastor, Jesus.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -1090,7 +1077,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Sl 73:1–28",
   "subtitulo": "",
   "fio": "A confiança de Asafe amadurece na presença de Deus; por Jesus Cristo, temos acesso ao Pai e esperança que permanece quando as forças falham.",
-  "elo": "Diante da prosperidade dos ímpios, Asafe quase abandona a confiança em Deus; no santuário, sua perspectiva é restaurada e ele reconhece o Senhor como sua porção eterna. Em Cristo, temos acesso à presença de Deus e uma herança que não perece.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -1135,7 +1121,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "Deus é minha porção para sempre",
-    "leitura": "Sl 73:23–26",
+    "leitura": "Sl 73:23–26; Fp 3:7–8",
     "reflexao": "Mesmo quando o coração e o corpo enfraquecem, Asafe confessa que Deus é sua fortaleza. Em Cristo, somos acolhidos na presença do Pai e firmados na esperança que não falha.",
     "descobrir": "Tenho buscado minha segurança em Deus ou nas circunstâncias?",
     "viver": "Agradeça a Jesus pelo acesso à presença de Deus.",
@@ -1173,7 +1159,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Pv 1:1–7; 8:22–31",
   "subtitulo": "",
   "fio": "Provérbios apresenta poeticamente a sabedoria como uma voz que chama à vida. O Novo Testamento revela em Cristo a plenitude da sabedoria de Deus.",
-  "elo": "A busca pela sabedoria que culmina em Cristo, em quem estão escondidos todos os tesouros da sabedoria.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -1198,7 +1183,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "TENSÃO",
     "titulo": "Quando o coração se divide",
-    "leitura": "1Rs 11:1–12",
+    "leitura": "1Rs 11:1–13",
     "reflexao": "O contraste doloroso: quando o coração se divide, até o homem mais sábio se desvia.",
     "descobrir": "Onde meu coração está dividido?",
     "viver": "Revise uma prioridade.",
@@ -1209,7 +1194,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "EIXO DA REDENÇÃO",
     "titulo": "A voz da sabedoria",
     "leitura": "Pv 8:22–36",
-    "reflexao": "Provérbios usa linguagem poética e personifica a sabedoria, convidando-nos a ouvi-la. Isso não descreve a origem de Jesus, que é eterno.",
+    "reflexao": "Provérbios usa linguagem poética e personifica a sabedoria, convidando-nos a ouvi-la. (Lembrete: Essa não é a descrição da origem de Jesus, que é eterno.)",
     "descobrir": "Tenho prestado atenção aos convites da Palavra?",
     "viver": "Escolha ouvir antes de agir.",
     "dia": "Quinta",
@@ -1256,13 +1241,12 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Ec 3:1–14; 12:13–14",
   "subtitulo": "",
   "fio": "Onde a vida “debaixo do sol” parece passageira e frágil, Jesus traz eternidade, esperança e sentido duradouro.",
-  "elo": "A vaidade do mundo sem Deus e o chamado a viver à luz do Criador e da esperança eterna.",
   "dias": [
    {
     "movimento": "CENÁRIO",
     "titulo": "A correria que cansa",
     "leitura": "Ec 1:1–11",
-    "reflexao": "O diagnóstico sincero da vida \"debaixo do sol\": o cansaço de correr atrás do vento.",
+    "reflexao": "O diagnóstico sincero da vida “debaixo do sol”: o cansaço de correr atrás do vento.",
     "descobrir": "O que tenho perseguido sem encontrar satisfação?",
     "viver": "Faça uma pausa consciente.",
     "dia": "Segunda",
@@ -1336,10 +1320,9 @@ window.TRAVESSIA_SEMANAS = [
   "bloco": "Poéticos e Sapienciais",
   "personagem": "Sulamita (Cantares)",
   "tema": "Mais forte que a morte",
-  "texto": "Ct 2:10–16; 8:6–7",
+  "texto": "Ct 2:10–17; 8:6–7",
   "subtitulo": "",
   "fio": "Cantares celebra a beleza e a fidelidade do amor humano. À luz de Efésios 5, esse amor pode refletir a entrega de Cristo por sua Igreja.",
-  "elo": "A aliança de amor e fidelidade que ecoa o relacionamento de Cristo com a sua Noiva, a Igreja.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -1355,7 +1338,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "O amor convida",
     "leitura": "Ct 2:8–17",
-    "reflexao": "A voz do Amado que chama: \"Levanta-te, querida minha, formosa minha, e vem\".",
+    "reflexao": "A voz do Amado que chama: “Levanta-te, querida minha, formosa minha, e vem”.",
     "descobrir": "Como respondo a convites de amor e cuidado?",
     "viver": "Dedique tempo a alguém.",
     "dia": "Terça",
@@ -1422,7 +1405,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Jó 19:23–27; 42:1–6",
   "subtitulo": "",
   "fio": "No sofrimento, Jó declara sua esperança em um Redentor vivo. À luz da ressurreição de Jesus, nossa esperança de redenção encontra pleno fundamento.",
-  "elo": "A confiança no Redentor vivo em meio ao sofrimento sem resposta aparente.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -1502,10 +1484,9 @@ window.TRAVESSIA_SEMANAS = [
   "bloco": "Históricos (AT)",
   "personagem": "Elias",
   "tema": "Quando a alma cansa depois da batalha",
-  "texto": "1Rs 19:1-18",
+  "texto": "1Rs 19:1–18",
   "subtitulo": "",
   "fio": "Deus chama o povo de volta da idolatria e sustenta os cansados, preparando o caminho para a revelação plena de Cristo.",
-  "elo": "O chamado ao retorno ao Deus verdadeiro e a preservação do remanescente fiel.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -1532,7 +1513,7 @@ window.TRAVESSIA_SEMANAS = [
     "titulo": "Quando a força termina",
     "leitura": "1Rs 19:1–8",
     "reflexao": "Após a grande vitória, o medo, a fuga para o deserto e o desejo de desistir.",
-    "descobrir": "Tenho respeitado meus limites?",
+    "descobrir": "Tenho colocado meus limites nas mãos de Deus?",
     "viver": "Descanse e peça ajuda.",
     "dia": "Quarta",
     "data": "2027-05-12"
@@ -1566,11 +1547,11 @@ window.TRAVESSIA_SEMANAS = [
    "perguntas": [
     "O que Tiago destaca sobre Elias e sua oração?",
     "Como Deus cuida de pessoas cansadas e limitadas?",
-    "Por quem podemos orar juntos sem impor soluções?"
+    "Por quem podemos orar juntos clamando por soluções?"
    ],
    "pratica": {
     "titulo": "Mapa de intercessão",
-    "texto": "Cada pessoa anota um nome ou desenha uma situação por que deseja orar. Intercedam juntos em frases curtas."
+    "texto": "Cada pessoa anota um nome ou desenha uma situação pela qual deseja orar. Intercedam juntos em frases curtas."
    },
    "missao": "Procurem alguém cansado e ofereçam descanso, escuta ou ajuda prática.",
    "oracao": "Restaura o altar da minha vida, Senhor; quando eu estiver cansado e sem forças, alimenta-me e fala comigo no silêncio da Tua presença.",
@@ -1588,7 +1569,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "2Rs 19:14–19; 20:1–6",
   "subtitulo": "",
   "fio": "Pela oração que busca livramento em Deus, a casa de Davi é preservada para que a linhagem messiânica continue.",
-  "elo": "A oração que busca livramento em Deus e prolonga a história da casa de Davi.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -1634,7 +1614,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "Paz em meio ao cerco",
     "leitura": "2Rs 20:1–11; Fp 4:6–7",
-    "reflexao": "A oração que move o coração de Deus e a paz que guarda a mente diante das notícias difíceis.",
+    "reflexao": "A oração que chega ao coração de Deus e a paz que guarda a mente diante das notícias difíceis.",
     "descobrir": "Tenho buscado paz por meio da oração?",
     "viver": "Acalme-se antes de responder.",
     "dia": "Sexta",
@@ -1671,7 +1651,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "2Rs 22:8–13; 23:1–3",
   "subtitulo": "",
   "fio": "O retorno às Escrituras gera arrependimento e renova a aliança, apontando para a purificação plena em Jesus.",
-  "elo": "A reforma nascida das Escrituras, mostrando o poder da Palavra de Deus para despertar arrependimento.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -1754,7 +1733,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Is 6:1–8; 53:4–6",
   "subtitulo": "",
   "fio": "Isaías revela a santidade de Deus e o Servo que carrega nossas dores, cumprido de modo pleno na cruz de Jesus.",
-  "elo": "A visão da santidade de Deus e a profecia mais nítida do sofrimento vicário de Cristo.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -1770,7 +1748,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "Eis-me aqui",
     "leitura": "Is 6:1–8",
-    "reflexao": "A visão do Deus três vezes santo, os lábios purificados pela brasa do altar e o \"Eis-me aqui\".",
+    "reflexao": "A visão do Deus três vezes santo, os lábios purificados pela brasa do altar e o “Eis-me aqui”.",
     "descobrir": "Estou disponível para servir?",
     "viver": "Diga sim a uma necessidade.",
     "dia": "Terça",
@@ -1799,7 +1777,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "A promessa se cumpre em Jesus",
-    "leitura": "Lc 4:16–21; 1Pe 2:22–25",
+    "leitura": "Lc 4:16–21; 1Pe 2:21–25",
     "reflexao": "Jesus abre o rolo de Isaías e cumpre em Si mesmo o ministério e o sacrifício do Servo.",
     "descobrir": "Tenho visto Jesus como cumprimento da promessa?",
     "viver": "Compartilhe um texto do Evangelho.",
@@ -1837,13 +1815,12 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Jr 1:4–10; 31:31–34",
   "subtitulo": "",
   "fio": "A Nova Aliança prometida por Jeremias — coração transformado e perdão definitivo — é selada pelo sangue de Jesus.",
-  "elo": "O anúncio de uma nova aliança interior e do perdão definitivo dos pecados em Jesus.",
   "dias": [
    {
     "movimento": "CENÁRIO",
     "titulo": "Chamados apesar da juventude",
     "leitura": "Jr 1:4–10, 17–19",
-    "reflexao": "Chamado ainda jovem para ser profeta às nações, com a promessa: \"Eu estou contigo para te livrar\".",
+    "reflexao": "Chamado ainda jovem para ser profeta às nações, com a promessa: “Eu estou contigo para te livrar”.",
     "descobrir": "Que medo me impede de responder?",
     "viver": "Encoraje alguém jovem.",
     "dia": "Segunda",
@@ -1851,7 +1828,7 @@ window.TRAVESSIA_SEMANAS = [
    },
    {
     "movimento": "CHAMADO",
-    "titulo": "Cisternas que não sustentam",
+    "titulo": "Cisternas que não saciam",
     "leitura": "Jr 2:11–13",
     "reflexao": "O diagnóstico da idolatria: trocar a fonte de águas vivas por cisternas rachadas.",
     "descobrir": "Onde procuro segurança falsa?",
@@ -1920,7 +1897,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Ez 36:24–28; 37:1–14",
   "subtitulo": "",
   "fio": "A renovação interior pelo Espírito promete vida onde há morte, apontando para o novo nascimento em Cristo.",
-  "elo": "A promessa da regeneração e da habitação do Espírito que dá vida nova ao povo de Deus.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2000,10 +1976,9 @@ window.TRAVESSIA_SEMANAS = [
   "bloco": "Profetas",
   "personagem": "Daniel",
   "tema": "Fiel até o fim",
-  "texto": "Dn 6:1–23;",
+  "texto": "Dn 6:1–23",
   "subtitulo": "",
   "fio": "A visão do Filho do Homem recebendo um reino eterno encontra em Jesus o Rei soberano que prevalece sobre todo império.",
-  "elo": "A preservação dos fiéis em terra estranha e a visão profética do Filho do Homem recebendo um reino eterno.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2038,8 +2013,8 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "EIXO DA REDENÇÃO",
     "titulo": "Um reino que permanece",
-    "leitura": "Dn 6:24-28; 7:13–14",
-    "reflexao": "O livramento da cova dos leões e a visão do Filho do Homem recebendo domínio, glória e reino eterno.",
+    "leitura": "Dn 6:24–28; 7:13–14",
+    "reflexao": "O resultado do livramento da cova dos leões e a visão do Filho do Homem recebendo domínio, glória e reino eterno.",
     "descobrir": "Minha esperança depende de governos?",
     "viver": "Sirva sem medo.",
     "dia": "Quinta",
@@ -2083,10 +2058,9 @@ window.TRAVESSIA_SEMANAS = [
   "bloco": "Profetas",
   "personagem": "Jonas",
   "tema": "Achados e perdidos",
-  "texto": "Jn 4:1-11",
+  "texto": "Jn 4:1–11",
   "subtitulo": "",
   "fio": "A misericórdia de Deus alcança os gentios e o sinal de Jonas aponta para os três dias que culminam na ressurreição de Cristo.",
-  "elo": "A misericórdia de Deus alcançando os gentios e o sinal de três dias apontando para a ressurreição.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2102,7 +2076,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "Deus nos encontra na queda",
     "leitura": "Jn 1:17; 2:1–10",
-    "reflexao": "No ventre do grande peixe, a oração quebrantada: \"Ao Senhor pertence a salvação\".",
+    "reflexao": "No ventre do grande peixe, a oração quebrantada: “Ao Senhor pertence a salvação”.",
     "descobrir": "Sei clamar quando erro?",
     "viver": "Reconheça uma fuga.",
     "dia": "Terça",
@@ -2112,7 +2086,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "TENSÃO",
     "titulo": "Uma cidade surpreende",
     "leitura": "Jn 3:1–10",
-    "reflexao": "A pregação mais curta da Bíblia e o arrependimento surpreendente de toda uma cidade pagã.",
+    "reflexao": "Uma pregação, um aviso e o arrependimento surpreendente de toda uma cidade pagã.",
     "descobrir": "Acredito que pessoas podem mudar?",
     "viver": "Evite uma generalização.",
     "dia": "Quarta",
@@ -2145,7 +2119,7 @@ window.TRAVESSIA_SEMANAS = [
    "comecar": "Qual atitude faz alguém se sentir visto e valorizado?",
    "abrir": "Alinhar o nosso coração ao coração missionário de Deus, que não quer que ninguém pereça.",
    "perguntas": [
-    "O que as parábolas de Lucas 15 revelam sobre Deus?",
+    "O que a parábola de Lucas 15 revela sobre Deus?",
     "O que Jonas precisava aprender sobre misericórdia?",
     "Que pessoas costumamos ignorar ou julgar?"
    ],
@@ -2165,11 +2139,10 @@ window.TRAVESSIA_SEMANAS = [
   "mes": "Julho",
   "bloco": "Profetas",
   "personagem": "Oseias",
-  "tema": "Volta pra casa",
+  "tema": "Volta para casa",
   "texto": "Os 2:19–20; 3:1–5",
   "subtitulo": "",
   "fio": "O amor que compra de volta quem se perdeu retrata o coração redentor de Deus, que pagou o preço por nós em Cristo.",
-  "elo": "O coração redentor de Deus comprando de volta o seu povo infiel por pura graça.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2215,7 +2188,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "Chamados pela misericórdia",
     "leitura": "Rm 9:22–26; 1Pe 2:9–10",
-    "reflexao": "Os que antes não eram povo são chamados \"filhos do Deus vivo\" pela pura misericórdia em Cristo.",
+    "reflexao": "Os que antes não eram povo são chamados “filhos do Deus vivo” pela pura misericórdia em Cristo.",
     "descobrir": "Como trato pessoas antes excluídas?",
     "viver": "Acolha quem busca recomeçar.",
     "dia": "Sexta",
@@ -2236,7 +2209,7 @@ window.TRAVESSIA_SEMANAS = [
     "titulo": "O caminho de volta",
     "texto": "Desenhem um caminho com a palavra “voltar” no início e “acolhimento” no fim. Conversem sobre arrependimento e perdão."
    },
-   "missao": "Procurem restaurar um hábito de oração ou um vínculo ferido quando for seguro.",
+   "missao": "Procurem restaurar um hábito de oração ou um vínculo ferido.",
    "oracao": "Senhor, quebra a minha autossuficiência e resgata o meu coração de tudo o que disputa o Teu lugar; obrigado porque o Teu amor pagou o preço da minha redenção em Jesus.",
    "data": "2027-07-10"
   }
@@ -2252,7 +2225,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Ml 3:1–4; 4:1–6",
   "subtitulo": "",
   "fio": "O último chamado do Antigo Testamento anuncia o mensageiro e o Sol da Justiça, apontando para a vinda de Cristo.",
-  "elo": "O anúncio do mensageiro e do Sol da Justiça que encerra o Antigo Testamento apontando para Cristo.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2278,7 +2250,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "TENSÃO",
     "titulo": "Perguntas difíceis diante de Deus",
     "leitura": "Ml 3:6–15",
-    "reflexao": "O cinismo de um povo que pergunta \"Em que temos de voltar?\" e duvida de que vale a pena servir a Deus.",
+    "reflexao": "O cinismo de um povo que pergunta “Em que temos de voltar?” e duvida de que vale a pena servir a Deus.",
     "descobrir": "Que dúvida preciso levar a Deus?",
     "viver": "Apresente uma dúvida a Deus.",
     "dia": "Quarta",
@@ -2298,7 +2270,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "A luz que chega em Jesus",
     "leitura": "Mc 1:1–4; Lc 1:76–79",
-    "reflexao": "João Batista cumpre a voz do mensageiro, anunciando o nascer do Sol da Justiça do alto.",
+    "reflexao": "João Batista cumpre a voz do mensageiro, anunciando o nascer do Sol da Justiça.",
     "descobrir": "Como tenho apontado para Cristo?",
     "viver": "Ofereça luz e cuidado a alguém.",
     "dia": "Sexta",
@@ -2334,8 +2306,7 @@ window.TRAVESSIA_SEMANAS = [
   "tema": "Por acaso ou com propósito?",
   "texto": "Et 4:1–17",
   "subtitulo": "",
-  "fio": "Mesmo sem o nome de Deus citado, Sua providência guarda o povo de onde viria o Messias da destruição.",
-  "elo": "Mesmo sem o nome de Deus mencionado, Sua providência salva o povo da promessa da destruição.",
+  "fio": "Mesmo sem o nome de Deus citado, o livro de Ester aponta para como Sua providência guarda o povo de onde viria o Messias da destruição.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2350,7 +2321,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "CHAMADO",
     "titulo": "Uma ameaça ao povo",
-    "leitura": "Et 3:1–11",
+    "leitura": "Et 3:1–15",
     "reflexao": "O decreto de extermínio contra todo o povo judeu ameaça interromper a história da promessa.",
     "descobrir": "Como reajo diante da injustiça?",
     "viver": "Ore por quem é ameaçado.",
@@ -2371,7 +2342,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "EIXO DA REDENÇÃO",
     "titulo": "Para um tempo como este",
     "leitura": "Et 4:12–17",
-    "reflexao": "\"Quem sabe se não foi para um tempo como este...\" — a providência invisível preserva o povo de onde viria o Messias.",
+    "reflexao": "“Quem sabe se não foi para um tempo como este...” — a providência invisível preserva o povo de onde viria o Messias.",
     "descobrir": "Onde posso agir com responsabilidade?",
     "viver": "Dê um passo corajoso.",
     "dia": "Quinta",
@@ -2400,7 +2371,7 @@ window.TRAVESSIA_SEMANAS = [
    ],
    "pratica": {
     "titulo": "Coragem que protege",
-    "texto": "Cada pessoa escreve uma atitude corajosa e responsável que poderia proteger ou incluir alguém."
+    "texto": "Cada pessoa escreve uma atitude corajosa e responsável que poderia proteger ou acolher alguém."
    },
    "missao": "Defendam com respeito alguém tratado injustamente e orem por quem não tem voz.",
    "oracao": "Pai, mesmo quando não enxergo o Teu nome escrito nos acontecimentos ao meu redor, dá-me coragem para obedecer e confiar na Tua providência soberana.",
@@ -2415,17 +2386,16 @@ window.TRAVESSIA_SEMANAS = [
   "bloco": "Históricos (AT)",
   "personagem": "Esdras",
   "tema": "Gloriosas ruínas",
-  "texto": "Ed 3:1-6",
+  "texto": "Ed 3:1–6",
   "subtitulo": "",
   "fio": "O povo pós-exílio é restaurado pela centralidade da Palavra, que em última análise aponta para Cristo em toda a Escritura.",
-  "elo": "A restauração do povo após o exílio por meio do ensino e da obediência às Escrituras.",
   "dias": [
    {
     "movimento": "CENÁRIO",
     "titulo": "A alegria e as lágrimas do retorno",
     "leitura": "Ed 1:1–6; 3:10–13",
     "reflexao": "O retorno do exílio, o altar reconstruído e a mistura de alegria e lágrimas nos alicerces do templo.",
-    "descobrir": "Como recebo recomeços imperfeitos?",
+    "descobrir": "Como recebo e ajo a respeito de recomeços imperfeitos?",
     "viver": "Agradeça por um recomeço.",
     "dia": "Segunda",
     "data": "2027-07-26"
@@ -2485,7 +2455,7 @@ window.TRAVESSIA_SEMANAS = [
     "titulo": "Uma leitura compartilhada",
     "texto": "Escolham uma pequena passagem, leiam em voz alta e cada pessoa conta algo que entendeu ou achou difícil."
    },
-   "missao": "Convidem alguém para uma conversa respeitosa sobre uma descoberta bíblica.",
+   "missao": "Convidem alguém para uma conversa sobre uma descoberta bíblica.",
    "oracao": "Dispõe o meu coração como o de Esdras, Senhor, para amar, praticar e compartilhar a Tua Palavra, encontrando na Tua verdade a alegria que nos fortalece.",
    "data": "2027-07-31"
   }
@@ -2501,7 +2471,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Ne 1:1–11; 6:15–16",
   "subtitulo": "",
   "fio": "A reconstrução de Jerusalém mostra o cuidado de Deus com seu povo. No Novo Testamento, a Igreja é edificada em Cristo, sua pedra angular.",
-  "elo": "A proteção da cidade e do povo para que o plano messiânico continuasse avançando.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2517,7 +2486,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "A oração vira ação",
     "leitura": "Ne 2:1–8, 17–18",
-    "reflexao": "A oração silenciosa diante do rei e o convite ao povo: \"Vinde, pois, e reedifiquemos\".",
+    "reflexao": "A oração silenciosa diante do rei e o convite ao povo: “Vinde, pois, e reedifiquemos”.",
     "descobrir": "Transformo preocupação em serviço?",
     "viver": "Ofereça ajuda prática.",
     "dia": "Terça",
@@ -2526,7 +2495,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "TENSÃO",
     "titulo": "Cansaço e oposição",
-    "leitura": "Ne 4:1–9, 16–20",
+    "leitura": "Ne 4:1–10, 16–20",
     "reflexao": "Zombaria externa, cansaço interno e a vigilância de quem trabalha com uma mão e segura a arma com a outra.",
     "descobrir": "Como reajo às críticas?",
     "viver": "Encoraje quem trabalha.",
@@ -2546,7 +2515,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "Pedras vivas em Cristo",
-    "leitura": "Ef 2:19–22; 1Pe 2:4–5",
+    "leitura": "Ef 2:19–22; 1Pe 2:4–6",
     "reflexao": "Em Cristo, somos pedras vivas edificadas juntas para sermos habitação de Deus no Espírito.",
     "descobrir": "Como contribuo para a Igreja?",
     "viver": "Sirva alguém da comunidade.",
@@ -2584,7 +2553,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Mt 1:18–25",
   "subtitulo": "",
   "fio": "A obediência discreta de José protege a infância de Jesus, o Emanuel que veio salvar o Seu povo dos pecados.",
-  "elo": "O pai adotivo que obedece à palavra de Deus e protege a infância de Jesus em meio aos perigos.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2667,7 +2635,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Lc 1:26–38, 46–55",
   "subtitulo": "",
   "fio": "Por meio do “faça-se” humilde de Maria, o Filho de Deus entra na história humana para resgatar e adotar pecadores.",
-  "elo": "O 'faça-se' que abre espaço para Deus entrar na história humana em carne e osso.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2683,7 +2650,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "Uma resposta de confiança",
     "leitura": "Lc 1:34–38",
-    "reflexao": "A submissão confiante ao poder do Espírito Santo: \"Cumpra-se em mim segundo a tua palavra\".",
+    "reflexao": "A submissão confiante ao poder do Espírito Santo: “Cumpra-se em mim segundo a tua palavra”.",
     "descobrir": "Aceito caminhos que não controlo?",
     "viver": "Ore antes de responder.",
     "dia": "Terça",
@@ -2693,7 +2660,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "TENSÃO",
     "titulo": "Coragem em tempos incertos",
     "leitura": "Lc 2:1–7, 34–35",
-    "reflexao": "A humildade da manjedoura e a profecia de que uma espada atravessaria a sua própria alma.",
+    "reflexao": "A humildade da manjedoura e a profecia do destino do bebê nos braços de Simeão.",
     "descobrir": "Que dificuldade enfrento com confiança?",
     "viver": "Apoie quem tem medo.",
     "dia": "Quarta",
@@ -2724,7 +2691,7 @@ window.TRAVESSIA_SEMANAS = [
    "titulo": "Fazei tudo o que Jesus disser",
    "leitura": "Jo 2:1–5; At 1:12–14",
    "comecar": "Quando uma orientação difícil ajudou vocês?",
-   "abrir": "A atitude permanente do discípulo: \"Fazei tudo o que ele vos disser\" e perseverar em oração com a Igreja.",
+   "abrir": "A atitude permanente do discípulo: “Fazei tudo o que ele vos disser” e perseverar em oração com a Igreja.",
    "perguntas": [
     "Que atitude de Maria aparece em João 2?",
     "Como a obediência a Jesus amadurece no cotidiano?",
@@ -2750,7 +2717,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Lc 1:5–20, 67–79",
   "subtitulo": "",
   "fio": "O cântico de Zacarias anuncia que a longa espera profética termina na visitação redentora de Deus em Cristo.",
-  "elo": "O encerramento de séculos de espera profética celebrando a visitação redentora de Deus.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2766,7 +2732,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "A promessa chega",
     "leitura": "Lc 1:11–17",
-    "reflexao": "A oração antiga é ouvida: o nascimento de João preparará um povo bem disposto para o Senhor.",
+    "reflexao": "A oração antiga é ouvida: o nascimento de João preparará um povo bem-disposto para o Senhor.",
     "descobrir": "Tenho reconhecido respostas de oração?",
     "viver": "Agradeça por uma promessa.",
     "dia": "Terça",
@@ -2833,7 +2799,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Lc 2:25–35",
   "subtitulo": "",
   "fio": "Em Jesus, Simeão reconhece a salvação preparada por Deus, cuja luz alcança todas as nações, tanto judeus quanto gentios.",
-  "elo": "O reconhecimento de que o menino Jesus é luz para as nações e glória de Israel.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2848,7 +2813,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "CHAMADO",
     "titulo": "A promessa nos braços",
-    "leitura": "Lc 2:26-27",
+    "leitura": "Lc 2:26–29",
     "reflexao": "No templo, ao tomar o menino Jesus nos braços, Simeão reconhece o cumprimento da promessa de toda uma vida.",
     "descobrir": "Tenho reconhecido a graça em Jesus?",
     "viver": "Agradeça pela vinda de Cristo.",
@@ -2859,7 +2824,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "TENSÃO",
     "titulo": "Nem todos acolhem a luz",
     "leitura": "Lc 2:33–35",
-    "reflexao": "Jesus seria sinal de contradição: motivo de queda para muitos, revelando os pensamentos dos corações.",
+    "reflexao": "Jesus seria sinal de contraste: motivo de queda para muitos, e de ascensão para outros.",
     "descobrir": "Como respondo à verdade que me confronta?",
     "viver": "Escute antes de discutir.",
     "dia": "Quarta",
@@ -2868,7 +2833,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "EIXO DA REDENÇÃO",
     "titulo": "Salvação para os povos",
-    "leitura": "Lc 2:28-32",
+    "leitura": "Lc 2:28–32",
     "reflexao": "A salvação de Deus não é restrita: é luz para revelação aos gentios e glória de Israel.",
     "descobrir": "Minha visão da salvação inclui outras pessoas?",
     "viver": "Acolha uma pessoa diferente.",
@@ -2916,7 +2881,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Jo 1:29–34",
   "subtitulo": "",
   "fio": "João Batista liga as profecias a Cristo e resume a redenção: Jesus é o Cordeiro que tira o pecado do mundo.",
-  "elo": "O precursor que liga o Antigo ao Novo Testamento e revela a identidade redentora de Jesus.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -2952,7 +2916,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "EIXO DA REDENÇÃO",
     "titulo": "Eis o Cordeiro de Deus",
     "leitura": "Jo 1:29–34",
-    "reflexao": "\"Eis o Cordeiro de Deus, que tira o pecado do mundo!\" — toda a história sacrificial converge para Jesus.",
+    "reflexao": "“Eis o Cordeiro de Deus, que tira o pecado do mundo!” — toda a história sacrificial converge para Jesus.",
     "descobrir": "Reconheço a obra do Cordeiro?",
     "viver": "Agradeça pela cruz.",
     "dia": "Quinta",
@@ -2962,7 +2926,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "Menos eu, mais Cristo",
     "leitura": "Jo 3:25–30",
-    "reflexao": "O lema do verdadeiro servo: \"Convém que ele cresça e que eu diminua\".",
+    "reflexao": "O lema do verdadeiro servo: “Convém que ele cresça e que eu diminua”.",
     "descobrir": "Tenho celebrado quando outros servem bem?",
     "viver": "Sirva em silêncio.",
     "dia": "Sexta",
@@ -2999,7 +2963,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Lc 5:1–11; Jo 21:15–19",
   "subtitulo": "",
   "fio": "A restauração de Pedro após a negação mostra que a missão de Cristo é sustentada pelo perdão e pela graça que reergue.",
-  "elo": "A restauração de quem falhou, mostrando que a missão de Cristo é sustentada pelo perdão.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -3015,7 +2978,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "Uma confissão verdadeira",
     "leitura": "Mt 16:13–20",
-    "reflexao": "A confissão inspirada pelo Pai: \"Tu és o Cristo, o Filho do Deus vivo\".",
+    "reflexao": "A confissão inspirada pelo Pai: “Tu és o Cristo, o Filho do Deus vivo”.",
     "descobrir": "Minha fé é só repetição de palavras?",
     "viver": "Confesse sua fé com sinceridade.",
     "dia": "Terça",
@@ -3035,7 +2998,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "EIXO DA REDENÇÃO",
     "titulo": "Restaurado para cuidar",
     "leitura": "Jo 21:15–19",
-    "reflexao": "À beira da praia, três perguntas de amor restauram quem havia negado três vezes: \"Apascenta as minhas ovelhas\".",
+    "reflexao": "À beira da praia, três perguntas de amor restauram quem havia negado três vezes: “Apascenta as minhas ovelhas”.",
     "descobrir": "Como posso cuidar de alguém?",
     "viver": "Cuide de alguém.",
     "dia": "Quinta",
@@ -3064,7 +3027,7 @@ window.TRAVESSIA_SEMANAS = [
    ],
    "pratica": {
     "titulo": "Uma nova chance",
-    "texto": "Cada pessoa escreve ou desenha algo que gostaria de aprender a fazer melhor. Orem por coragem para recomeçar sem humilhação."
+    "texto": "Cada pessoa escreve ou desenha algo que gostaria de aprender a fazer melhor. Orem por coragem para recomeçar."
    },
    "missao": "Encorajem alguém que errou a recomeçar com responsabilidade e graça.",
    "oracao": "Obrigado porque as minhas quedas não são a última palavra quando volto para Jesus; restaura-me pelo Teu amor e usa a minha vida para cuidar de outros.",
@@ -3079,16 +3042,15 @@ window.TRAVESSIA_SEMANAS = [
   "bloco": "Evangelhos",
   "personagem": "João (o Apóstolo)",
   "tema": "Uma nova identidade",
-  "texto": "Jo 21:20-25",
+  "texto": "Jo 21:20–25",
   "subtitulo": "",
   "fio": "O testemunho de João proclama que o Verbo eterno se encarnou e se entregou para que tenhamos vida em Seu nome.",
-  "elo": "O testemunho ocular de que a vida eterna se manifestou em Jesus e habita entre nós. João abre não do nome próprio e assume uma nova identidade: O discípulo a quem Jesus ama. Esse passa a ser seu novo nome.",
   "dias": [
    {
     "movimento": "CENÁRIO",
     "titulo": "De impulsivo a discípulo",
-    "leitura": "Mc 1:19–20; 3:17",
-    "reflexao": "De pescador impetuoso (\"filho do trovão\") a discípulo moldado pela convivência íntima com Jesus.",
+    "leitura": "Mc 1:19–20; 3:17; Jo 21:20–25",
+    "reflexao": "De pescador impetuoso (“filho do trovão”) a discípulo moldado pela convivência íntima com Jesus.",
     "descobrir": "Como minha convivência com Jesus tem mudado?",
     "viver": "Controle uma resposta impulsiva.",
     "dia": "Segunda",
@@ -3165,13 +3127,12 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Mt 9:9–13; 28:18–20",
   "subtitulo": "",
   "fio": "A graça que chama um publicano e o envia na Grande Comissão conecta a redenção em Cristo à missão entre todas as nações.",
-  "elo": "A graça que chama um publicano e conecta a história de Jesus à missão de fazer discípulos.",
   "dias": [
    {
     "movimento": "CENÁRIO",
     "titulo": "O chamado chega ao trabalho",
     "leitura": "Mt 9:9",
-    "reflexao": "Sentado na coletoria de impostos, desprezado pelos religiosos, Mateus ouve o chamado direto: \"Segue-me\".",
+    "reflexao": "Sentado na coletoria de impostos, desprezado pelos religiosos, Mateus ouve o chamado direto: “Segue-me”.",
     "descobrir": "Escuto o convite de Cristo no cotidiano?",
     "viver": "Responda com prontidão.",
     "dia": "Segunda",
@@ -3248,7 +3209,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Jo 19:38–42; Mt 27:57–60",
   "subtitulo": "",
   "fio": "O sepultamento real de Jesus confirma a veracidade da cruz e prepara o túmulo vazio da ressurreição que nos dá nova vida.",
-  "elo": "O cuidado com o corpo de Jesus que confirma a realidade histórica de sua morte antes da ressurreição.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -3303,7 +3263,7 @@ window.TRAVESSIA_SEMANAS = [
   ],
   "casa": {
    "titulo": "Uma vida que recomeça em Cristo",
-   "leitura": "Rm 6:1-8",
+   "leitura": "Rm 6:1–8",
    "comecar": "O que significa deixar algo para trás e começar de novo?",
    "abrir": "Sepultados com Cristo pelo batismo para andarmos em novidade de vida.",
    "perguntas": [
@@ -3331,7 +3291,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "At 7:54–60",
   "subtitulo": "",
   "fio": "No primeiro mártir, a graça de Jesus se manifesta no perdão aos perseguidores e na visão gloriosa do Filho do Homem.",
-  "elo": "A continuidade do padrão de Cristo no primeiro mártir: graça, perdão e visão do Filho do Homem.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -3376,7 +3335,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "Perdão em meio à dor",
-    "leitura": "At 7:57–60;",
+    "leitura": "At 7:57–60; Lc 23:34,46",
     "reflexao": "Entregando o espírito a Jesus e perdoando os que o apedrejavam, refletindo a cruz de Cristo.",
     "descobrir": "Sou capaz de renunciar à vingança?",
     "viver": "Peça um coração perdoador.",
@@ -3414,7 +3373,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "At 8:26–39",
   "subtitulo": "",
   "fio": "Filipe mostra a chave da leitura redentiva: todas as Escrituras apontam para Jesus e abrem o Evangelho às nações.",
-  "elo": "A chave hermenêutica da redenção: mostrar como as Escrituras apontam para Jesus e abrem portas às nações.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -3422,7 +3380,7 @@ window.TRAVESSIA_SEMANAS = [
     "leitura": "At 6:5; 8:4–8",
     "reflexao": "Um diácono evangelista que anuncia Cristo em Samaria e traz grande alegria à cidade.",
     "descobrir": "Tenho compartilhado aquilo que recebi?",
-    "viver": "Fale de Cristo com respeito.",
+    "viver": "Fale de Cristo com amor.",
     "dia": "Segunda",
     "data": "2027-10-18"
    },
@@ -3497,7 +3455,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "At 16:11–15",
   "subtitulo": "",
   "fio": "O Senhor abre corações pela graça para expandir o Evangelho a novas terras e transformar lares em centros de comunhão.",
-  "elo": "A expansão da história da redenção para a Europa, mostrando o Senhor abrindo corações e lares.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -3580,7 +3537,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "At 10:1–8, 34–48",
   "subtitulo": "",
   "fio": "A graça derruba barreiras históricas e confirma que a salvação em Cristo alcança todas as nações pelo poder do Espírito.",
-  "elo": "O derramamento do Espírito sobre os gentios confirmando que a salvação em Cristo é para todas as nações.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -3616,7 +3572,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "EIXO DA REDENÇÃO",
     "titulo": "O Evangelho alcança todos",
     "leitura": "At 10:34–43",
-    "reflexao": "\"Deus não faz acepção de pessoas\": paz por meio de Jesus Cristo, Senhor de todos, e perdão dos pecados mediante a fé nEle.",
+    "reflexao": "“Deus não faz acepção de pessoas”: paz por meio de Jesus Cristo, Senhor de todos, e perdão dos pecados mediante a fé nEle.",
     "descobrir": "Acredito que a graça é para todos?",
     "viver": "Compartilhe a paz de Cristo.",
     "dia": "Quinta",
@@ -3663,7 +3619,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Fm 1:8–21",
   "subtitulo": "",
   "fio": "O pedido de Paulo para colocar o débito na própria conta reflete a graça de Cristo, que assumiu a nossa dívida e nos reconcilia.",
-  "elo": "O poder reconciliador da cruz refazendo relações humanas à luz da nova identidade em Cristo.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -3679,7 +3634,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "Um nome com nova história",
     "leitura": "Fm 1:8–11",
-    "reflexao": "Paulo apela em nome do amor por Onésimo, que antes fora \"inútil\" e agora se tornara útil para a obra.",
+    "reflexao": "Paulo apela em nome do amor por Onésimo, que antes fora “inútil” e agora se tornara útil para a obra.",
     "descobrir": "Deixo que o passado defina alguém?",
     "viver": "Reconheça uma mudança em alguém.",
     "dia": "Terça",
@@ -3699,7 +3654,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "EIXO DA REDENÇÃO",
     "titulo": "Uma dívida assumida",
     "leitura": "Fm 1:17–22",
-    "reflexao": "\"Se te deve alguma coisa ou te prejudicou, põe isso na minha conta\": a substituição que retrata a graça de Cristo por nós.",
+    "reflexao": "“Se te deve alguma coisa ou te prejudicou, põe isso na minha conta”: a substituição que retrata a graça de Cristo por nós.",
     "descobrir": "O que a graça custou a Cristo?",
     "viver": "Agradeça pelo perdão.",
     "dia": "Quinta",
@@ -3746,13 +3701,12 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "At 4:36–37; 11:22–26",
   "subtitulo": "",
   "fio": "O encorajamento e a acolhida constroem a comunidade da graça onde vidas são formadas e enviadas para o Reino.",
-  "elo": "A força da comunhão e do encorajamento mútuo na construção de uma igreja fiel.",
   "dias": [
    {
     "movimento": "CENÁRIO",
     "titulo": "Generosidade sem holofotes",
     "leitura": "At 4:36–37",
-    "reflexao": "José de Chipre, chamado pelos apóstolos de Barnabé (\"filho da consolação/encorajamento\"), vende um campo com generosidade.",
+    "reflexao": "José de Chipre, chamado pelos apóstolos de Barnabé (“filho da consolação/encorajamento”), vende um campo com generosidade.",
     "descobrir": "Divido recursos com alegria?",
     "viver": "Ofereça ajuda generosa.",
     "dia": "Segunda",
@@ -3829,7 +3783,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "At 9:1–19; Gl 2:20",
   "subtitulo": "",
   "fio": "A graça alcança um opositor e proclama que a justificação vem unicamente pela fé em Cristo crucificado e ressurreto.",
-  "elo": "A graça radical que transforma um opositor em apóstolo das nações, proclamando Cristo crucificado.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -3845,7 +3798,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "Um encontro que muda tudo",
     "leitura": "At 9:1–9",
-    "reflexao": "O encontro com o Jesus ressurreto na estrada de Damasco: \"Saulo, Saulo, por que me persegues?\".",
+    "reflexao": "O encontro com o Jesus ressurreto na estrada de Damasco: “Saulo, Saulo, por que me persegues?”.",
     "descobrir": "Que mudança Jesus pede de mim?",
     "viver": "Recorde sua caminhada com Cristo.",
     "dia": "Terça",
@@ -3874,7 +3827,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "Graça anunciada às nações",
-    "leitura": "Rm 3:21–26; Ef 3:6-11",
+    "leitura": "Rm 3:21–26; Ef 3:6–11",
     "reflexao": "A justiça de Deus manifestada gratuitamente pela redenção em Cristo e anunciada às nações.",
     "descobrir": "Minha fé alcança outras pessoas?",
     "viver": "Ore por missionários.",
@@ -3912,7 +3865,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "2Tm 1:3–7; 2:1–2",
   "subtitulo": "",
   "fio": "A história da redenção avança entre gerações pela fidelidade ao Evangelho, e nos chama a transmitir a fé em Cristo.",
-  "elo": "A transmissão fiel do Evangelho entre gerações — o mesmo chamado que sustenta os 50 anos da igreja.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -3937,7 +3889,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "TENSÃO",
     "titulo": "Ninguém é jovem demais",
-    "leitura": "1Tm 4:12–16;",
+    "leitura": "1Tm 4:12–16; 2Tm 1:8",
     "reflexao": "Juventude, fragilidade, timidez ou vergonha diante do sofrimento pelo Evangelho.",
     "descobrir": "Deixo a idade definir meu valor?",
     "viver": "Encoraje alguém jovem.",
@@ -3947,8 +3899,8 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "EIXO DA REDENÇÃO",
     "titulo": "Guardar a boa notícia",
-    "leitura": "2Tm 1:11–14",
-    "reflexao": "Deus nos salvou e chamou não por obras, mas segundo a Sua graça em Cristo Jesus; guardar o bom depósito pelo Espírito.",
+    "leitura": "2Tm 1:9–14",
+    "reflexao": "Deus nos salvou e chamou não por obras, mas segundo a Sua graça em Cristo Jesus; guardar a verdade preciosa pelo Espírito.",
     "descobrir": "Guardo o Evangelho com fidelidade?",
     "viver": "Leia um texto da Bíblia.",
     "dia": "Quinta",
@@ -3995,12 +3947,11 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Ap 1:9–20",
   "subtitulo": "",
   "fio": "Jesus não está ausente da história: Ele caminha vivo no meio da Sua igreja, guarda os Seus e tem as chaves sobre a morte.",
-  "elo": "O início de dezembro revelando Jesus presente, soberano e cuidando das igrejas na história.",
   "dias": [
    {
     "movimento": "CENÁRIO",
     "titulo": "Uma palavra para igrejas cansadas",
-    "leitura": "Ap 1:1–8",
+    "leitura": "Ap 1:1–9",
     "reflexao": "A revelação de Jesus Cristo dada a João no exílio de Patmos para encorajar igrejas provadas na história.",
     "descobrir": "Creio que Jesus vê sua Igreja?",
     "viver": "Ore por uma comunidade.",
@@ -4020,7 +3971,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "TENSÃO",
     "titulo": "Diante da glória de Cristo",
-    "leitura": "Ap 1:17-18",
+    "leitura": "Ap 1:17–18",
     "reflexao": "O impacto da glória divina que faz o servo cair aos pés como morto.",
     "descobrir": "Como respondo à sua santidade?",
     "viver": "Adore com reverência.",
@@ -4078,7 +4029,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Ap 5:1–14",
   "subtitulo": "",
   "fio": "A vitória redentora de Cristo acontece pelo sacrifício do Cordeiro, reunindo para Deus um povo de todas as tribos e línguas.",
-  "elo": "O centro redentivo do céu e da terra: a vitória de Cristo pela sua morte e sangue derramado.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -4135,7 +4085,7 @@ window.TRAVESSIA_SEMANAS = [
    "titulo": "Digno é o Cordeiro",
    "leitura": "Ap 5:11–14",
    "comecar": "Que motivo nos leva a celebrar juntos?",
-   "abrir": "Unir a nossa voz ao cântico celestial: \"Digno é o Cordeiro que foi morto...\".",
+   "abrir": "Unir a nossa voz ao cântico celestial: “Digno é o Cordeiro que foi morto...”.",
    "perguntas": [
     "Por que o céu adora o Cordeiro em Apocalipse 5?",
     "O que a vitória de Jesus nos ensina sobre poder e serviço?",
@@ -4161,7 +4111,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Ap 19:11–16",
   "subtitulo": "",
   "fio": "O mesmo Jesus que veio em humildade como menino em Belém é o Rei Fiel e Verdadeiro que reinará em justiça eterna.",
-  "elo": "A ponte entre o Natal e a glória final: o mesmo Jesus que veio em humildade reinará em justiça.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -4176,7 +4125,7 @@ window.TRAVESSIA_SEMANAS = [
    {
     "movimento": "CHAMADO",
     "titulo": "A humildade do Verbo",
-    "leitura": "Jo 1:14; Fp 2:6–8",
+    "leitura": "Jo 1:14; Fp 2:5–8",
     "reflexao": "O Verbo que Se fez carne e humilhou-Se até a morte de cruz.",
     "descobrir": "Tenho imitado a humildade de Cristo?",
     "viver": "Sirva sem buscar destaque.",
@@ -4207,7 +4156,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "Jesus é Senhor dos senhores",
     "leitura": "Ap 19:14–16",
-    "reflexao": "Sobre o manto e sobre a coxa está escrito: \"Rei dos reis e Senhor dos senhores\".",
+    "reflexao": "Sobre o manto e sobre a coxa está escrito: “Rei dos reis e Senhor dos senhores”.",
     "descobrir": "Minha vida reconhece o senhorio de Jesus?",
     "viver": "Compartilhe a esperança do Natal.",
     "dia": "Sexta",
@@ -4244,7 +4193,6 @@ window.TRAVESSIA_SEMANAS = [
   "texto": "Ap 21:1–6; 22:12–21",
   "subtitulo": "",
   "fio": "O Alfa e o Ômega conclui a história da redenção restaurando toda a criação na presença de Deus para sempre.",
-  "elo": "O desfecho da história da redenção e do ano jubilar: toda a criação restaurada na presença de Deus.",
   "dias": [
    {
     "movimento": "CENÁRIO",
@@ -4260,7 +4208,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "CHAMADO",
     "titulo": "Tudo será renovado",
     "leitura": "Ap 21:5–8",
-    "reflexao": "Aquele que está assentado no trono declara: \"Eis que faço novas todas as coisas\" e dá de graça da fonte da água da vida ao que tem sede.",
+    "reflexao": "Aquele que está assentado no trono declara: “Eis que faço novas todas as coisas” e dá de graça da fonte da água da vida ao que tem sede.",
     "descobrir": "Creio que Deus fará novas todas as coisas?",
     "viver": "Ore com esperança.",
     "dia": "Terça",
@@ -4290,7 +4238,7 @@ window.TRAVESSIA_SEMANAS = [
     "movimento": "ECO NAS ESCRITURAS",
     "titulo": "O convite permanece aberto",
     "leitura": "Ap 22:16–17",
-    "reflexao": "A Estrela da manhã e o convite da graça: \"Vem!\" — quem tem sede venha e tome de graça da água da vida.",
+    "reflexao": "A Estrela da manhã e o convite da graça: “Vem!” — quem tem sede venha e tome de graça da água da vida.",
     "descobrir": "Tenho acolhido o convite da graça?",
     "viver": "Convide alguém a conhecer Jesus.",
     "dia": "Sexta",
@@ -4301,7 +4249,7 @@ window.TRAVESSIA_SEMANAS = [
    "titulo": "Vem, Senhor Jesus!",
    "leitura": "Ap 22:20–21",
    "comecar": "O que você espera com alegria ao olhar para o futuro?",
-   "abrir": "\"Certamente venho sem demora. Amém! Vem, Senhor Jesus!\" — encerrar o ano com a graça do Senhor Jesus sobre toda a igreja.",
+   "abrir": "“Certamente venho sem demora. Amém! Vem, Senhor Jesus!” — encerrar o ano com a graça do Senhor Jesus sobre toda a igreja.",
    "perguntas": [
     "Que clamor encerra o livro de Apocalipse?",
     "Como a promessa de Jesus renova nossas esperanças?",

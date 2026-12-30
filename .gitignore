@@ -1,5 +1,6 @@
 # Arquivos-fonte originais (ficam no OneDrive, fora do repositório)
 *.docx
+*.pdf
 *.xlsx
 WhatsApp Image*.jpeg
 ~$*

@@ -22,7 +22,7 @@ app/                 ← esta é a pasta que vai para a hospedagem
   mensagens.js       ← LINKS DAS MENSAGENS (editar aqui)
   assets/semanas/    ← artes de cada semana (ex.: 04-isaque.jpg)
 tools/
-  build_data.py      ← regenera app/data.js a partir do .docx e da planilha
+  build_data.py      ← regenera app/data.js a partir do PDF final e da planilha
   serve.js           ← servidor local para testes
 ```
 
@@ -45,7 +45,7 @@ Salve a imagem (formato 16:9, como as artes de Adão, Noé e Abraão) em `app/as
 
 ## Atualizar o conteúdo do devocional
 
-Se o `.docx` ou a planilha forem corrigidos, rode na pasta Travessia:
+Os textos vêm do PDF final (`Travessia_2027_Lecionario_A5.pdf`). Se ele for corrigido, substitua o arquivo mantendo o nome e rode na pasta Travessia:
 
 ```powershell
 python tools/build_data.py

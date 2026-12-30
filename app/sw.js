@@ -1,5 +1,5 @@
 /* Cache simples para uso offline. Ao publicar mudanças, aumente a versão abaixo. */
-const VERSAO = "travessia-v3";
+const VERSAO = "travessia-v4";
 const ARQUIVOS = ["./", "index.html", "styles.css", "app.js", "data.js", "mensagens.js", "manifest.webmanifest", "assets/icon.svg"];
 
 self.addEventListener("install", (e) => {
